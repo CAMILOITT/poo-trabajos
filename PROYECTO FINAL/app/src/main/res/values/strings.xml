@@ -1,3 +1,10 @@
 <resources>
-    <string name="app_name">ProyectoFinal</string>
+    <string name="app_name">Recetas Favoritas</string>
+    <string name="title_favoritos">Favoritos</string>
+    <string name="hint_favoritos">Toca ♥ en una receta para guardarla aquí</string>
+    <string name="label_recetas">Recetas</string>
+    <string name="label_que_cocino">¿Qué cocino?</string>
+    <string name="label_favoritos">Favoritos</string>
+    <string name="badge_mia">Mía</string>
+    <string name="badge_precargada">Precargada</string>
 </resources>
