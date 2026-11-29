@@ -6,3 +6,5 @@
 # archivos innecesarios de JAVA
 /nbproject
 /build
+
+target/

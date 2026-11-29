@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Una fila de la lista de pasos: numero, texto y boton quitar -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:background="@drawable/bg_campo"
+    android:gravity="center_vertical"
+    android:minHeight="48dp"
+    android:orientation="horizontal"
+    android:paddingStart="12dp">
+
+    <TextView
+        android:id="@+id/lblNumeroPaso"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:background="@drawable/bg_numero"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        tools:text="1" />
+
+    <TextView
+        android:id="@+id/lblTextoPaso"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:textColor="@color/texto"
+        android:textSize="15sp"
+        tools:text="Lavar y cocinar la quinua 15 min." />
+
+    <ImageButton
+        android:id="@+id/btnQuitarPaso"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Quitar"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:tint="@color/texto_suave" />
+</LinearLayout>
