@@ -7,8 +7,7 @@ import androidx.room.RoomDatabase;
 
 @Database(entities = {Pais.class, Receta.class}, version = 4)
 public abstract class AppDatabase extends RoomDatabase {
-    public abstract RecetaDao recetaDao();
-
+    public abstract RecetaCRUD recetaDao();
     private static volatile AppDatabase INSTANCE;
 
     public static AppDatabase getDatabase(final Context context) {

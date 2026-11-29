@@ -38,29 +38,27 @@ public class MainActivity extends AppCompatActivity {
         nav.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
             if (itemId == R.id.nav_favoritos) {
-                showFavorites();
+                verFavoritos();
             } else {
-                showEmpty();
+                verVacio();
             }
             return true;
         });
-
-        // Default view
         nav.setSelectedItemId(R.id.nav_favoritos);
     }
 
-    private void showFavorites() {
+    private void verFavoritos() {
         layoutFavoritos.setVisibility(View.VISIBLE);
         tvEmpty.setVisibility(View.GONE);
-        loadFavoritos();
+        cargarRecetasFavoritas();
     }
 
-    private void showEmpty() {
+    private void verVacio() {
         layoutFavoritos.setVisibility(View.GONE);
         tvEmpty.setVisibility(View.VISIBLE);
     }
 
-    private void loadFavoritos() {
+    private void cargarRecetasFavoritas() {
         List<RecetaConPais> favoritas = db.recetaDao().getFavoritasConPais();
         
         if (favoritas.isEmpty()) {

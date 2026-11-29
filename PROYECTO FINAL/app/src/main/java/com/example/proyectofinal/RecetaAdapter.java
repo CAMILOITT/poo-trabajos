@@ -37,16 +37,10 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.ViewHolder
         
         holder.tvBadge.setText(receta.esDelUsuario ? "Mía" : "Precargada");
         
-        int color = getColorForReceta(receta.nombre);
+        int color = receta.id % 2 == 0 ? Color.parseColor("#E07A5F") : Color.parseColor("#81B29A");
+
         GradientDrawable drawable = (GradientDrawable) holder.viewColor.getBackground();
         drawable.setColor(color);
-    }
-
-    private int getColorForReceta(String nombre) {
-        if (nombre == null) return Color.GRAY;
-        if (nombre.contains("Locro")) return Color.parseColor("#F0B429");
-        if (nombre.contains("Ensalada")) return Color.parseColor("#81B29A");
-        return Color.parseColor("#E07A5F");
     }
 
     @Override
