@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Tarjeta de la lista de Recetas (diseño de Liz) -->
+<!-- Tarjeta de la lista de Recetas (diseño de Liz, igual a su proyecto) -->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -9,10 +9,8 @@
     android:layout_marginTop="6dp"
     android:layout_marginEnd="16dp"
     android:layout_marginBottom="6dp"
-    app:cardBackgroundColor="@color/white"
     app:cardCornerRadius="16dp"
-    app:cardElevation="2dp"
-    app:strokeWidth="0dp">
+    app:cardElevation="2dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -25,7 +23,7 @@
             android:id="@+id/vColor"
             android:layout_width="64dp"
             android:layout_height="64dp"
-            android:background="@color/verde" />
+            android:background="@color/verde_principal" />
 
         <LinearLayout
             android:layout_width="0dp"
@@ -38,7 +36,6 @@
                 android:id="@+id/lblNombre"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/texto"
                 android:textSize="18sp"
                 android:textStyle="bold"
                 tools:text="Locro de papa" />
@@ -47,21 +44,21 @@
                 android:id="@+id/lblPaisKcal"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/texto_suave"
+                android:textColor="@color/gris_texto"
                 android:textSize="14sp"
-                tools:text="Ecuador · 320 kcal/porción" />
+                tools:text="Ecuador · 320 kcal/porcion" />
 
             <TextView
                 android:id="@+id/lblEtiqueta"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:background="@drawable/bg_badge"
+                android:background="@color/verde_claro_liz"
                 android:paddingStart="8dp"
                 android:paddingTop="2dp"
                 android:paddingEnd="8dp"
                 android:paddingBottom="2dp"
-                android:textColor="@color/verde"
+                android:textColor="@color/verde_principal"
                 android:textSize="12sp"
                 android:textStyle="bold"
                 tools:text="Precargada" />
@@ -73,9 +70,8 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:contentDescription="@string/desc_favorito"
-            android:padding="4dp"
             android:src="@drawable/ic_no_favorito"
-            app:tint="@color/verde" />
+            app:tint="@color/verde_principal" />
 
     </LinearLayout>
 

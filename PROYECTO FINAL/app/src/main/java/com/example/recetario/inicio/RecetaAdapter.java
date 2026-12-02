@@ -1,4 +1,6 @@
-package com.example.recetario;
+package com.example.recetario.inicio;
+
+import com.example.recetario.R;
 
 import android.view.LayoutInflater;
 import android.view.View;

@@ -13,7 +13,7 @@
         android:theme="@style/Theme.Recetario">
         <!-- pantalla principal con las 3 pestañas -->
         <activity
-            android:name=".MainActivity"
+            android:name=".inicio.MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -24,7 +24,7 @@
         </activity>
         <!-- se abre con el boton + -->
         <activity
-            android:name=".CraerRecetasActivity"
+            android:name=".crearreceta.CraerRecetasActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

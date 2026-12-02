@@ -1,0 +1,252 @@
+package com.example.recetario.inicio;
+
+import com.example.recetario.crearreceta.CraerRecetasActivity;
+import com.example.recetario.datos.BaseDatos;
+
+import com.example.recetario.R;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.view.View;
+import android.widget.EditText;
+import android.widget.TextView;
+
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.recetario.favoritos.RecetaCRUD;
+import com.example.recetario.favoritos.RecetaConPais;
+import com.example.recetario.modelo.Receta;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
+import com.google.android.material.chip.ChipGroup;
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class MainActivity extends AppCompatActivity {
+
+    private BaseDatos baseDatos;
+    private RecetaDAO recetaDAO;
+    private RecyclerView rvRecetas;
+    private RecetaAdapter adaptador;
+    private EditText txtBuscar;
+    private ChipGroup cgFiltros;
+    private FloatingActionButton btnAgregar;
+    private View layRecetas;
+
+    // del proyecto de Favoritos (mismos nombres)
+    private RecyclerView rvFavoritos;
+    private com.example.recetario.favoritos.RecetaAdapter adapter;
+    private RecetaCRUD recetaCRUD;
+    private TextView tvHint, tvEmpty;
+    private View layoutFavoritos;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        WindowCompat.enableEdgeToEdge(getWindow());
+        setContentView(R.layout.activity_main);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+
+        abrirBaseDatos();
+        configurarLista();
+        configurarBuscador();
+        configurarFiltros();
+        configurarNavegacion();
+
+        // el boton + solo llama al metodo
+        btnAgregar = findViewById(R.id.btnAgregar);
+        btnAgregar.setOnClickListener(v -> abrirCrearReceta());
+    }
+
+    // cada vez que se vuelve a esta pantalla (por ejemplo despues de crear una receta)
+    @Override
+    protected void onResume() {
+        super.onResume();
+        actualizarListas();
+    }
+
+    private void abrirBaseDatos() {
+        baseDatos = new BaseDatos(this);
+        baseDatos.getReadableDatabase();
+        recetaDAO = new RecetaDAO(baseDatos);
+        recetaCRUD = new RecetaCRUD(baseDatos);
+    }
+
+    // ===== pantalla Recetas (logica de Liz) =====
+
+    private void configurarLista() {
+        rvRecetas = findViewById(R.id.rvRecetas);
+        rvRecetas.setLayoutManager(new LinearLayoutManager(this));
+        adaptador = new RecetaAdapter(new ArrayList<>(), R.layout.item_receta, this);
+        rvRecetas.setAdapter(adaptador);
+    }
+
+    private void cargarRecetas() {
+        adaptador.actualizarRecetas(recetaDAO.listarRecetas());
+    }
+
+    private void configurarBuscador() {
+        txtBuscar = findViewById(R.id.txtBuscar);
+        txtBuscar.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                filtrarPorTexto(s.toString());
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+            }
+        });
+    }
+
+    private void filtrarPorTexto(String texto) {
+        adaptador.actualizarRecetas(recetaDAO.buscarPorTexto(texto));
+    }
+
+    private void configurarFiltros() {
+        cgFiltros = findViewById(R.id.cgFiltros);
+        cgFiltros.setOnCheckedStateChangeListener((grupo, idsMarcados) -> aplicarFiltro(idsMarcados.get(0)));
+    }
+
+    private void aplicarFiltro(int idChip) {
+        ArrayList<Receta> recetas;
+        if (idChip == R.id.chipMisRecetas)
+        {
+            recetas = recetaDAO.listarMisRecetas();
+        }
+        else if (idChip == R.id.chipFecha)
+        {
+            recetas = recetaDAO.listarPorFecha();
+        }
+        else if (idChip == R.id.chipPais)
+        {
+            recetas = recetaDAO.listarPorPais();
+        }
+        else if (idChip == R.id.chipCalorias)
+        {
+            recetas = recetaDAO.listarRecetas();
+            ordenarPorCalorias(recetas);
+        }
+        else
+        {
+            recetas = recetaDAO.listarRecetas();
+        }
+        adaptador.actualizarRecetas(recetas);
+    }
+
+    // de menos a mas calorias por porcion
+    private void ordenarPorCalorias(ArrayList<Receta> recetas) {
+        recetas.sort((a, b) -> Float.compare(a.calcularCaloriasPorPorcion(), b.calcularCaloriasPorPorcion()));
+    }
+
+    private void abrirCrearReceta() {
+        Intent intent = new Intent(this, CraerRecetasActivity.class);
+        startActivity(intent);
+    }
+
+    // ===== pantalla Favoritos (codigo del proyecto de Favoritos) =====
+
+    private void verRecetas() {
+        layRecetas.setVisibility(View.VISIBLE);
+        layoutFavoritos.setVisibility(View.GONE);
+        tvEmpty.setVisibility(View.GONE);
+    }
+
+    private void verFavoritos() {
+        layRecetas.setVisibility(View.GONE);
+        layoutFavoritos.setVisibility(View.VISIBLE);
+        tvEmpty.setVisibility(View.GONE);
+        cargarRecetasFavoritas();
+    }
+
+    private void verVacio() {
+        layRecetas.setVisibility(View.GONE);
+        layoutFavoritos.setVisibility(View.GONE);
+        tvEmpty.setVisibility(View.VISIBLE);
+    }
+
+    private void cargarRecetasFavoritas() {
+        List<RecetaConPais> favoritas = recetaCRUD.getFavoritasConPais();
+
+        if (favoritas.isEmpty()) {
+            rvFavoritos.setVisibility(View.GONE);
+            tvHint.setVisibility(View.VISIBLE);
+            tvHint.setText("Aun no existe recetas favoritas, agregalas dando al <3");
+        } else {
+            rvFavoritos.setVisibility(View.VISIBLE);
+            tvHint.setVisibility(View.GONE);
+            adapter = new com.example.recetario.favoritos.RecetaAdapter(favoritas);
+            rvFavoritos.setAdapter(adapter);
+        }
+    }
+
+    // corazon de la lista de Recetas (marca o desmarca)
+    public void cambiarFavorita(Receta receta) {
+        receta.cambiarFavorita();
+        recetaDAO.cambiarFavorita(receta.getId(), receta.getEsFavorita());
+        actualizarListas();
+    }
+
+    // corazon de la lista de Favoritos (la quita)
+    public void quitarFavorita(int idReceta) {
+        recetaDAO.cambiarFavorita(idReceta, false);
+        actualizarListas();
+    }
+
+    // vuelve a cargar las dos listas respetando lo que esta buscado o filtrado
+    private void actualizarListas() {
+        String texto = txtBuscar.getText().toString();
+        if (texto.isEmpty())
+        {
+            aplicarFiltro(cgFiltros.getCheckedChipId());
+        }
+        else
+        {
+            filtrarPorTexto(texto);
+        }
+        cargarRecetasFavoritas();
+    }
+
+    // ===== barra de abajo (como en el proyecto de Favoritos + pestaña Recetas) =====
+
+    private void configurarNavegacion() {
+        layRecetas = findViewById(R.id.layRecetas);
+        layoutFavoritos = findViewById(R.id.layoutFavoritos);
+        rvFavoritos = findViewById(R.id.rvFavoritos);
+        tvHint = findViewById(R.id.tvHint);
+        tvEmpty = findViewById(R.id.tvEmpty);
+
+        rvFavoritos.setLayoutManager(new LinearLayoutManager(this));
+
+        BottomNavigationView nav = findViewById(R.id.bottomNavigationView);
+        nav.setOnItemSelectedListener(item -> {
+            int itemId = item.getItemId();
+            if (itemId == R.id.nav_recetas) {
+                verRecetas();
+            } else if (itemId == R.id.nav_favoritos) {
+                verFavoritos();
+            } else {
+                verVacio();
+            }
+            return true;
+        });
+        nav.setSelectedItemId(R.id.nav_recetas);
+    }
+}

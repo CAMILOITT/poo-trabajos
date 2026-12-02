@@ -1,4 +1,4 @@
-package com.example.recetario;
+package com.example.recetario.datos;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -18,10 +18,8 @@ import com.example.recetario.modelo.UnidadMedida;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
-import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
-import java.util.Date;
 
 public class BaseDatos extends SQLiteOpenHelper {
 
@@ -195,113 +193,6 @@ public class BaseDatos extends SQLiteOpenHelper {
 
         resultado.close();
         return listaUnidades;
-    }
-
-    // todas las recetas con su pais y sus ingredientes (para la lista y favoritos)
-    public ArrayList<Receta> obtenerRecetas() {
-        ArrayList<Receta> listaRecetas = new ArrayList<>();
-        SQLiteDatabase conexion = getReadableDatabase();
-        SimpleDateFormat formatoFecha = new SimpleDateFormat("yyyy-MM-dd");
-
-        Cursor resultado = conexion.rawQuery("SELECT\n" +
-        "    R.REC_Id,\n" +
-        "    R.REC_Nombre,\n" +
-        "    R.REC_Descripcion,\n" +
-        "    R.REC_Dificultad,\n" +
-        "    R.REC_Fecha,\n" +
-        "    R.REC_TiempoEstimado,\n" +
-        "    R.REC_NumeroPorciones,\n" +
-        "    R.REC_EsDelUsuario,\n" +
-        "    R.REC_Valoracion,\n" +
-        "    R.REC_EsFavorita,\n" +
-        "    P.GEN_Id,\n" +
-        "    P.GEN_PaisDeOrigen,\n" +
-        "    P.GEN_RegionDeOrigen\n" +
-        "FROM\n" +
-        "    RECETAS R\n" +
-        "    INNER JOIN PAISES P ON R.GEN_Id = P.GEN_Id\n" +
-        "ORDER BY\n" +
-        "    R.REC_Nombre;", null);
-
-        while (resultado.moveToNext())
-        {
-            int id = resultado.getInt(0);
-            String nombre = resultado.getString(1);
-            String descripcion = resultado.getString(2);
-            String dificultad = resultado.getString(3);
-            Date fecha = null;
-            try
-            {
-                fecha = formatoFecha.parse(resultado.getString(4));
-            }
-            catch (ParseException e)
-            {
-                Log.e("BaseDatos", "Fecha mal escrita en la receta " + id);
-            }
-            int tiempoEstimado = resultado.getInt(5);
-            int numeroPorciones = resultado.getInt(6);
-            boolean esDelUsuario = resultado.getInt(7) == 1;
-            int valoracion = resultado.getInt(8);
-            boolean esFavorita = resultado.getInt(9) == 1;
-
-            Pais pais = new Pais(resultado.getInt(10), resultado.getString(11), resultado.getString(12), new ArrayList<>());
-
-            Receta receta = new Receta(id, nombre, descripcion, dificultad, fecha, tiempoEstimado, null,
-                    numeroPorciones, esDelUsuario, valoracion, esFavorita, pais, new ArrayList<>(), new ArrayList<>());
-            receta.setListaDeIngredientes(obtenerIngredientesDeReceta(conexion, id));
-            listaRecetas.add(receta);
-        }
-
-        resultado.close();
-        return listaRecetas;
-    }
-
-    // los ingredientes de una receta, sirven para calcular las calorias
-    private ArrayList<IngredienteReceta> obtenerIngredientesDeReceta(SQLiteDatabase conexion, int idReceta) {
-        ArrayList<IngredienteReceta> listaIngredientes = new ArrayList<>();
-
-        Cursor resultado = conexion.rawQuery("SELECT\n" +
-        "    I.ING_Id,\n" +
-        "    I.ING_Nombre,\n" +
-        "    I.ING_Tipo,\n" +
-        "    I.ING_GramosProteinas,\n" +
-        "    I.ING_GramosGrasas,\n" +
-        "    I.ING_GramosCarbohidratos,\n" +
-        "    I.ING_UnidadMedida,\n" +
-        "    U.UME_Id,\n" +
-        "    U.UME_Codigo,\n" +
-        "    U.UME_Nombre,\n" +
-        "    U.UME_EquivalenciaGramos,\n" +
-        "    X.ixr_Cantidad\n" +
-        "FROM\n" +
-        "    INGREDIENTES_X_RECETAS X\n" +
-        "    INNER JOIN INGREDIENTES I ON X.ING_Id = I.ING_Id\n" +
-        "    INNER JOIN UNIDADES_MEDIDA U ON X.UME_Id = U.UME_Id\n" +
-        "WHERE\n" +
-        "    X.REC_Id = ?;", new String[]{String.valueOf(idReceta)});
-
-        while (resultado.moveToNext())
-        {
-            Ingrediente ingrediente = new Ingrediente(resultado.getInt(0), resultado.getString(1), resultado.getString(2),
-                    resultado.getFloat(3), resultado.getFloat(4), resultado.getFloat(5), resultado.getString(6));
-            UnidadMedida unidad = new UnidadMedida(resultado.getInt(7), resultado.getString(8),
-                    resultado.getString(9), resultado.getFloat(10));
-            float cantidad = resultado.getFloat(11);
-
-            listaIngredientes.add(new IngredienteReceta(ingrediente, unidad, cantidad));
-        }
-
-        resultado.close();
-        return listaIngredientes;
-    }
-
-    // marca o desmarca una receta como favorita (el corazon)
-    public void cambiarFavorita(int idReceta, boolean esFavorita) {
-        SQLiteDatabase conexion = getWritableDatabase();
-
-        ContentValues valores = new ContentValues();
-        valores.put("REC_EsFavorita", esFavorita ? 1 : 0);
-        conexion.update("RECETAS", valores, "REC_Id = ?", new String[]{String.valueOf(idReceta)});
     }
 
     // guarda la receta con sus ingredientes y pasos

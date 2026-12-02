@@ -33,7 +33,7 @@
     </string-array>
     <!-- Pantalla principal (Recetas de Liz + Favoritos) -->
     <string name="titulo_recetario">Recetario</string>
-    <string name="hint_buscar">Buscar por nombre o país...</string>
+    <string name="hint_buscar">Buscar por nombre o país..</string>
     <string name="filtro_todas">Todas</string>
     <string name="filtro_pais">País</string>
     <string name="filtro_calorias">Calorías</string>

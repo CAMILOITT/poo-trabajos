@@ -1,4 +1,8 @@
-package com.example.recetario;
+package com.example.recetario.crearreceta;
+
+import com.example.recetario.datos.BaseDatos;
+
+import com.example.recetario.R;
 
 import android.os.Bundle;
 import android.view.View;
