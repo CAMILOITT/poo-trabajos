@@ -3,13 +3,13 @@
     <item
         android:id="@+id/nav_recetas"
         android:icon="@drawable/ic_recetas"
-        android:title="Recetas" />
+        android:title="@string/label_recetas" />
     <item
         android:id="@+id/nav_que_cocino"
         android:icon="@drawable/ic_que_cocino"
-        android:title="¿Qué cocino?" />
+        android:title="@string/label_que_cocino" />
     <item
         android:id="@+id/nav_favoritos"
         android:icon="@drawable/ic_heart_filled"
-        android:title="Favoritos" />
+        android:title="@string/label_favoritos" />
 </menu>

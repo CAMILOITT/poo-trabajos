@@ -1,10 +1,55 @@
 <resources>
-    <string name="app_name">Recetas Favoritas</string>
-    <string name="title_favoritos">Favoritos</string>
-    <string name="hint_favoritos">Toca ♥ en una receta para guardarla aquí</string>
+    <string name="app_name">Recetario</string>
+
+    <!-- Datos de ejemplo para ver el diseño. Luego se llenan desde la base de datos -->
+    <string-array name="paises">
+        <item>Selecciona un país</item>
+        <item>Ecuador</item>
+        <item>Perú</item>
+        <item>México</item>
+        <item>Colombia</item>
+        <item>España</item>
+    </string-array>
+
+    <string-array name="ingredientes">
+        <item>Selecciona ingrediente</item>
+        <item>Quinua</item>
+        <item>Tomate</item>
+        <item>Pepino</item>
+        <item>Papa</item>
+        <item>Huevo</item>
+    </string-array>
+
+    <string-array name="unidades">
+        <item>gramos (g)</item>
+        <item>kilogramos (kg)</item>
+        <item>mililitros (ml)</item>
+        <item>litros (l)</item>
+        <item>cucharaditas</item>
+        <item>cucharadas</item>
+        <item>tazas</item>
+        <item>unidades</item>
+        <item>pizca</item>
+    </string-array>
+    <!-- Pantalla principal (Recetas de Liz + Favoritos) -->
+    <string name="titulo_recetario">Recetario</string>
+    <string name="hint_buscar">Buscar por nombre o país...</string>
+    <string name="filtro_todas">Todas</string>
+    <string name="filtro_pais">País</string>
+    <string name="filtro_calorias">Calorías</string>
+    <string name="filtro_fecha">Fecha</string>
+    <string name="filtro_mis_recetas">Mis recetas</string>
+    <string name="desc_agregar">Agregar receta</string>
+    <string name="desc_favorito">Marcar como favorita</string>
+    <string name="etiqueta_mia">Mía</string>
+    <string name="etiqueta_precargada">Precargada</string>
+    <string name="formato_pais_kcal">%1$s · %2$d kcal/porción</string>
+    <string name="sin_resultados">No hay recetas que coincidan</string>
+
     <string name="label_recetas">Recetas</string>
     <string name="label_que_cocino">¿Qué cocino?</string>
     <string name="label_favoritos">Favoritos</string>
-    <string name="badge_mia">Mía</string>
-    <string name="badge_precargada">Precargada</string>
+    <string name="title_favoritos">Favoritos</string>
+    <string name="hint_favoritos">Aún no tienes recetas favoritas, toca ♥ en una receta para guardarla aquí</string>
+    <string name="proximamente">Próximamente...</string>
 </resources>

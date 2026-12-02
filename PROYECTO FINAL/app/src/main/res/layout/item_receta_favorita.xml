@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta de la lista de Favoritos (diseño del otro proyecto), mismos ids que item_receta -->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginHorizontal="16dp"
-    android:layout_marginVertical="8dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="8dp"
+    app:cardBackgroundColor="@color/white"
     app:cardCornerRadius="16dp"
     app:cardElevation="2dp"
     app:strokeWidth="0dp">
@@ -15,7 +20,7 @@
         android:padding="12dp">
 
         <View
-            android:id="@+id/viewColorImg"
+            android:id="@+id/vColor"
             android:layout_width="80dp"
             android:layout_height="80dp"
             android:background="@drawable/rounded_image_placeholder"
@@ -24,52 +29,56 @@
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
-            android:id="@+id/tvNombreReceta"
+            android:id="@+id/lblNombre"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
-            android:text="Nombre de la Receta"
-            android:textColor="#333333"
+            android:textColor="@color/texto"
             android:textSize="18sp"
             android:textStyle="bold"
-            app:layout_constraintEnd_toStartOf="@+id/ivFavorito"
-            app:layout_constraintStart_toEndOf="@id/viewColorImg"
-            app:layout_constraintTop_toTopOf="@id/viewColorImg" />
+            app:layout_constraintEnd_toStartOf="@+id/imgFavorito"
+            app:layout_constraintStart_toEndOf="@id/vColor"
+            app:layout_constraintTop_toTopOf="@id/vColor"
+            tools:text="Nombre de la receta" />
 
         <TextView
-            android:id="@+id/tvInfoReceta"
+            android:id="@+id/lblPaisKcal"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="País · 0 kcal/porción"
-            android:textColor="#888888"
+            android:textColor="@color/texto_suave"
             android:textSize="14sp"
-            app:layout_constraintEnd_toEndOf="@id/tvNombreReceta"
-            app:layout_constraintStart_toStartOf="@id/tvNombreReceta"
-            app:layout_constraintTop_toBottomOf="@id/tvNombreReceta" />
+            app:layout_constraintEnd_toEndOf="@id/lblNombre"
+            app:layout_constraintStart_toStartOf="@id/lblNombre"
+            app:layout_constraintTop_toBottomOf="@id/lblNombre"
+            tools:text="País · 0 kcal/porción" />
 
         <TextView
-            android:id="@+id/tvBadge"
+            android:id="@+id/lblEtiqueta"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:background="@drawable/bg_badge"
-            android:paddingHorizontal="8dp"
-            android:paddingVertical="2dp"
-            android:text="Precargada"
-            android:textColor="#00897B"
+            android:paddingStart="8dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="2dp"
+            android:textColor="@color/verde"
             android:textSize="12sp"
-            app:layout_constraintStart_toStartOf="@id/tvNombreReceta"
-            app:layout_constraintTop_toBottomOf="@id/tvInfoReceta" />
+            app:layout_constraintStart_toStartOf="@id/lblNombre"
+            app:layout_constraintTop_toBottomOf="@id/lblPaisKcal"
+            tools:text="Precargada" />
 
         <ImageView
-            android:id="@+id/ivFavorito"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/ic_heart_filled"
+            android:id="@+id/imgFavorito"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="@string/desc_favorito"
+            android:padding="4dp"
+            android:src="@drawable/ic_favorito"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:tint="#00897B" />
+            app:tint="@color/verde" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

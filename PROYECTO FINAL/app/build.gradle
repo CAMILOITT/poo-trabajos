@@ -3,13 +3,15 @@ plugins {
 }
 
 android {
-    namespace 'com.example.proyectofinal'
-    compileSdk 34
+    namespace 'com.example.recetario'
+    compileSdk {
+        version = release(37)
+    }
 
     defaultConfig {
-        applicationId "com.example.proyectofinal"
-        minSdk 31
-        targetSdk 34
+        applicationId "com.example.recetario"
+        minSdk 26
+        targetSdk 37
         versionCode 1
         versionName "1.0"
 
@@ -29,12 +31,10 @@ android {
 }
 
 dependencies {
+    implementation libs.activity.ktx
     implementation libs.appcompat
+    implementation libs.constraintlayout
     implementation libs.material
-    implementation libs.room.runtime
-    implementation libs.room.ktx
-    annotationProcessor libs.room.compiler
-
     testImplementation libs.junit
     androidTestImplementation libs.ext.junit
     androidTestImplementation libs.espresso.core
