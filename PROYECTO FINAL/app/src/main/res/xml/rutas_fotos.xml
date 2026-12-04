@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carpeta donde la camara deja la foto antes de guardarla en la base -->
+<paths>
+    <cache-path
+        name="fotos"
+        path="fotos/" />
+</paths>

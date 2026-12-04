@@ -22,11 +22,26 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <!-- se abre con el boton + -->
+        <!-- se abre al tocar una receta -->
+        <activity
+            android:name=".detallereceta.DetalleRecetaActivity"
+            android:exported="false" />
+        <!-- se abre con el boton + y con Editar -->
         <activity
             android:name=".crearreceta.CraerRecetasActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <!-- para que la camara pueda guardar la foto de la receta -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fotos"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/rutas_fotos" />
+        </provider>
     </application>
 
 </manifest>

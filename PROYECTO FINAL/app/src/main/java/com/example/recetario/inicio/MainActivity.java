@@ -1,6 +1,7 @@
 package com.example.recetario.inicio;
 
 import com.example.recetario.crearreceta.CraerRecetasActivity;
+import com.example.recetario.detallereceta.DetalleRecetaActivity;
 import com.example.recetario.datos.BaseDatos;
 
 import com.example.recetario.R;
@@ -48,6 +49,8 @@ public class MainActivity extends AppCompatActivity {
     private RecetaCRUD recetaCRUD;
     private TextView tvHint, tvEmpty;
     private View layoutFavoritos;
+    private EditText etBuscarFavoritos;
+    private ChipGroup cgOrdenFavoritos;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -64,6 +67,7 @@ public class MainActivity extends AppCompatActivity {
         configurarLista();
         configurarBuscador();
         configurarFiltros();
+        configurarBuscadorFavoritos();
         configurarNavegacion();
 
         // el boton + solo llama al metodo
@@ -161,6 +165,13 @@ public class MainActivity extends AppCompatActivity {
         startActivity(intent);
     }
 
+    // lo llama la tarjeta al tocarla (en Recetas y en Favoritos)
+    public void abrirDetalle(int idReceta) {
+        Intent intent = new Intent(this, DetalleRecetaActivity.class);
+        intent.putExtra("idReceta", idReceta);
+        startActivity(intent);
+    }
+
     // ===== pantalla Favoritos (codigo del proyecto de Favoritos) =====
 
     private void verRecetas() {
@@ -183,9 +194,23 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void cargarRecetasFavoritas() {
-        List<RecetaConPais> favoritas = recetaCRUD.getFavoritasConPais();
+        List<RecetaConPais> favoritas;
+        String texto = etBuscarFavoritos.getText().toString();
 
-        if (favoritas.isEmpty()) {
+        // con texto se busca, si no se usa el orden del chip
+        if (!texto.isEmpty()) {
+            favoritas = recetaCRUD.buscarFavoritas(texto);
+        } else if (cgOrdenFavoritos.getCheckedChipId() == R.id.chipAlfabeto) {
+            favoritas = recetaCRUD.getFavoritasAlfabeto();
+        } else {
+            favoritas = recetaCRUD.getFavoritasConPais();
+        }
+
+        if (favoritas.isEmpty() && !texto.isEmpty()) {
+            rvFavoritos.setVisibility(View.GONE);
+            tvHint.setVisibility(View.VISIBLE);
+            tvHint.setText("No hay favoritas que coincidan con la busqueda");
+        } else if (favoritas.isEmpty()) {
             rvFavoritos.setVisibility(View.GONE);
             tvHint.setVisibility(View.VISIBLE);
             tvHint.setText("Aun no existe recetas favoritas, agregalas dando al <3");
@@ -222,6 +247,28 @@ public class MainActivity extends AppCompatActivity {
             filtrarPorTexto(texto);
         }
         cargarRecetasFavoritas();
+    }
+
+    // buscador y orden de Favoritos (igual que en la pantalla de Liz)
+    private void configurarBuscadorFavoritos() {
+        etBuscarFavoritos = findViewById(R.id.etBuscarFavoritos);
+        cgOrdenFavoritos = findViewById(R.id.cgOrdenFavoritos);
+
+        etBuscarFavoritos.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                cargarRecetasFavoritas();
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+            }
+        });
+        cgOrdenFavoritos.setOnCheckedStateChangeListener((grupo, idsMarcados) -> cargarRecetasFavoritas());
     }
 
     // ===== barra de abajo (como en el proyecto de Favoritos + pestaña Recetas) =====

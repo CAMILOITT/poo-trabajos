@@ -41,6 +41,21 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.RecetaView
 
         holder.lblNombre.setText(receta.getNombre());
 
+        // la foto del usuario, la de la receta precargada o la de por defecto
+        if (receta.getImagen() != null)
+        {
+            holder.imgReceta.setImageBitmap(receta.getImagen());
+        }
+        else if (receta.getImgRecurso() != null)
+        {
+            int idImagen = pantalla.getResources().getIdentifier(receta.getImgRecurso(), "drawable", pantalla.getPackageName());
+            holder.imgReceta.setImageResource(idImagen);
+        }
+        else
+        {
+            holder.imgReceta.setImageResource(R.drawable.ic_sin_foto);
+        }
+
         int kcal = Math.round(receta.calcularCaloriasPorPorcion());
         holder.lblPaisKcal.setText(pantalla.getString(R.string.formato_pais_kcal,
                 receta.getPais().getPaisDeOrigen(), kcal));
@@ -65,6 +80,9 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.RecetaView
 
         // el corazon solo llama al metodo de la pantalla
         holder.imgFavorito.setOnClickListener(v -> pantalla.cambiarFavorita(receta));
+
+        // agregado: tocar la tarjeta abre el detalle
+        holder.itemView.setOnClickListener(v -> pantalla.abrirDetalle(receta.getId()));
     }
 
     @Override
@@ -80,7 +98,7 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.RecetaView
     // guarda los componentes de una tarjeta
     public static class RecetaViewHolder extends RecyclerView.ViewHolder {
         TextView lblNombre, lblPaisKcal, lblEtiqueta;
-        ImageView imgFavorito;
+        ImageView imgReceta, imgFavorito;
 
         public RecetaViewHolder(@NonNull View vista) {
             super(vista);
@@ -88,6 +106,8 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.RecetaView
             lblPaisKcal = vista.findViewById(R.id.lblPaisKcal);
             lblEtiqueta = vista.findViewById(R.id.lblEtiqueta);
             imgFavorito = vista.findViewById(R.id.imgFavorito);
+            imgReceta = vista.findViewById(R.id.imgReceta);
+            imgReceta.setClipToOutline(true); // para que la foto tenga las esquinas redondas
         }
     }
 }

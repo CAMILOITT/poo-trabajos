@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Galeria (Elegir foto) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:translateX="0.0" android:translateY="0.0">
+    <group android:scaleX="1.0" android:scaleY="1.0">
+        <path android:pathData="M4.0,3.0 h16.0 a2.0,2.0 0 0 1 2.0,2.0 v13.0 a2.0,2.0 0 0 1 -2.0,2.0 h-16.0 a2.0,2.0 0 0 1 -2.0,-2.0 v-13.0 a2.0,2.0 0 0 1 2.0,-2.0 Z" android:strokeColor="#FF2A9D8F" android:strokeWidth="1.8" android:strokeLineJoin="round" />
+        <path android:pathData="M6.0,9.0 a2.0,2.0 0 1,0 4.0,0 a2.0,2.0 0 1,0 -4.0,0 Z" android:strokeColor="#FF2A9D8F" android:strokeWidth="1.8" android:strokeLineJoin="round" />
+        <path android:pathData="M2,17 l6,-5 l4,3 l4,-4 l6,5" android:strokeColor="#FF2A9D8F" android:strokeWidth="1.8" android:strokeLineJoin="round" />
+    </group>
+    </group>
+</vector>

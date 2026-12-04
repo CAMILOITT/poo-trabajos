@@ -5,6 +5,8 @@ import com.example.recetario.datos.BaseDatos;
 import android.content.ContentValues;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 
 import com.example.recetario.modelo.Ingrediente;
 import com.example.recetario.modelo.IngredienteReceta;
@@ -77,6 +79,12 @@ public class RecetaDAO {
         SQLiteDatabase db = baseDatos.getWritableDatabase();
         ContentValues valores = new ContentValues();
         valores.put("REC_EsFavorita", esFavorita ? 1 : 0);
+        // cuando se marco, para mostrarla primero en Favoritos
+        if (esFavorita) {
+            valores.put("REC_FechaFavorita", new SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault()).format(new Date()));
+        } else {
+            valores.putNull("REC_FechaFavorita");
+        }
         db.update("RECETAS", valores, "REC_Id = ?", new String[]{String.valueOf(idReceta)});
     }
 
@@ -121,7 +129,9 @@ public class RecetaDAO {
                 cursor.getString(cursor.getColumnIndexOrThrow("REC_Descripcion")),
                 cursor.getString(cursor.getColumnIndexOrThrow("REC_Dificultad")),
                 convertirFecha(cursor.getString(cursor.getColumnIndexOrThrow("REC_Fecha"))),
-                cursor.getInt(cursor.getColumnIndexOrThrow("REC_TiempoEstimado")), null,
+                cursor.getInt(cursor.getColumnIndexOrThrow("REC_TiempoEstimado")),
+                convertirImagen(cursor.getBlob(cursor.getColumnIndexOrThrow("REC_Img"))),
+                cursor.getString(cursor.getColumnIndexOrThrow("REC_ImgRecurso")),
                 cursor.getInt(cursor.getColumnIndexOrThrow("REC_NumeroPorciones")),
                 cursor.getInt(cursor.getColumnIndexOrThrow("REC_EsDelUsuario")) == 1,
                 cursor.getInt(cursor.getColumnIndexOrThrow("REC_Valoracion")),
@@ -156,5 +166,13 @@ public class RecetaDAO {
         } catch (ParseException e) {
             return null;
         }
+    }
+
+    // la foto del usuario viene en REC_Img como bytes
+    private Bitmap convertirImagen(byte[] bytes) {
+        if (bytes == null) {
+            return null;
+        }
+        return BitmapFactory.decodeByteArray(bytes, 0, bytes.length);
     }
 }

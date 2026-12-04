@@ -16,4 +16,9 @@
     <color name="verde_principal">#5B9A8B</color>
     <color name="verde_claro_liz">#E3F0EC</color>
     <color name="gris_texto">#6B7280</color>
+
+    <!-- Grafico del detalle de receta -->
+    <color name="grafico_proteinas">#7FB89E</color>
+    <color name="grafico_carbohidratos">#F2C14E</color>
+    <color name="grafico_grasas">#E89C7A</color>
 </resources>

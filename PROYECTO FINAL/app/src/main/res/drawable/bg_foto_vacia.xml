@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recuadro punteado para agregar la foto (Crear receta) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FBF6EC" />
+    <stroke
+        android:width="1.5dp"
+        android:color="#B9D9D3"
+        android:dashGap="5dp"
+        android:dashWidth="6dp" />
+    <corners android:radius="18dp" />
+</shape>

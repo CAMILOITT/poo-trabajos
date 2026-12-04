@@ -14,6 +14,16 @@
 --   - Un paso no repite su numero dentro de la misma receta
 --   - CHECK de valores validos (dificultad, macros, unidad, tiempos)
 --   - REC_Fecha se guarda como yyyy-MM-dd para poder ordenar por fecha
+--
+--  Cambio agregado despues (app VERSION_BD = 3)
+--   - REC_FechaFavorita: fecha y hora en que se marco como favorita
+--     (yyyy-MM-dd HH:mm:ss), para mostrar primero la ultima favorita.
+--     Es NULL si no es favorita o si vino precargada.
+--
+--  Cambio agregado despues (app VERSION_BD = 4)
+--   - REC_ImgRecurso: nombre de la foto de res/drawable-nodpi que usa
+--     una receta precargada (ej. img_locro_de_papa). Las del usuario
+--     lo dejan en NULL y guardan su foto en REC_Img (BLOB).
 -- =====================================================================
 
 PRAGMA foreign_keys = ON;
@@ -48,10 +58,12 @@ CREATE TABLE RECETAS (
     REC_Fecha            DATE NOT NULL,
     REC_TiempoEstimado   INTEGER CHECK (REC_TiempoEstimado > 0),
     REC_Img              BLOB,
+    REC_ImgRecurso       VARCHAR(30),
     REC_NumeroPorciones  INTEGER NOT NULL CHECK (REC_NumeroPorciones > 0),
     REC_EsDelUsuario     BOOLEAN NOT NULL DEFAULT 0,
     REC_Valoracion       SMALLINT NOT NULL DEFAULT 0 CHECK (REC_Valoracion IN (-1, 0, 1)),
     REC_EsFavorita       BOOLEAN NOT NULL DEFAULT 0,
+    REC_FechaFavorita    DATETIME,
     FOREIGN KEY (GEN_Id) REFERENCES PAISES (GEN_Id)
 );
 

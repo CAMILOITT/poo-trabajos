@@ -33,12 +33,16 @@
     </string-array>
     <!-- Pantalla principal (Recetas de Liz + Favoritos) -->
     <string name="titulo_recetario">Recetario</string>
+    <string name="subtitulo_recetario">Cocina, disfruta, repite ♡</string>
+    <string name="subtitulo_favoritos">Tus recetas guardadas</string>
     <string name="hint_buscar">Buscar por nombre o país..</string>
     <string name="filtro_todas">Todas</string>
     <string name="filtro_pais">País</string>
     <string name="filtro_calorias">Calorías</string>
     <string name="filtro_fecha">Fecha</string>
     <string name="filtro_mis_recetas">Mis recetas</string>
+    <string name="orden_recientes">Recientes</string>
+    <string name="orden_alfabeto">A-Z</string>
     <string name="desc_agregar">Agregar receta</string>
     <string name="desc_favorito">Marcar como favorita</string>
     <string name="etiqueta_mia">Mía</string>

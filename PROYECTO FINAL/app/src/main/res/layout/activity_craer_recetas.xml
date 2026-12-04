@@ -51,6 +51,112 @@
             android:orientation="vertical"
             android:padding="16dp">
 
+            <!-- ===== FOTO DE LA RECETA (prototipo) ===== -->
+            <FrameLayout
+                android:id="@+id/layFoto"
+                android:layout_width="match_parent"
+                android:layout_height="170dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_foto_vacia">
+
+                <!-- se ve cuando ya hay foto -->
+                <ImageView
+                    android:id="@+id/imgFoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="Foto de la receta"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnCambiarFoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_gravity="bottom|end"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/bg_boton_borde"
+                    android:drawableStart="@drawable/ic_camara"
+                    android:drawablePadding="6dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="14dp"
+                    android:text="Cambiar"
+                    android:textAllCaps="false"
+                    android:textColor="@color/verde"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    app:backgroundTint="@null" />
+
+                <!-- se ve cuando todavia no hay foto -->
+                <LinearLayout
+                    android:id="@+id/laySinFoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circulo_verde"
+                        android:contentDescription="@null"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_camara" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Agrega una foto de tu receta"
+                        android:textColor="@color/texto"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <Button
+                            android:id="@+id/btnTomarFoto"
+                            android:layout_width="0dp"
+                            android:layout_height="40dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_boton_verde"
+                            android:drawableStart="@drawable/ic_camara"
+                            android:drawableTint="@color/white"
+                            android:paddingStart="14dp"
+                            android:paddingEnd="14dp"
+                            android:text="Tomar foto"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            app:backgroundTint="@null" />
+
+                        <Button
+                            android:id="@+id/btnGaleria"
+                            android:layout_width="0dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_boton_borde"
+                            android:drawableStart="@drawable/ic_galeria"
+                            android:paddingStart="14dp"
+                            android:paddingEnd="14dp"
+                            android:text="Galería"
+                            android:textAllCaps="false"
+                            android:textColor="@color/verde"
+                            android:textSize="13sp"
+                            android:textStyle="bold"
+                            app:backgroundTint="@null" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
             <!-- Nombre -->
             <TextView
                 android:id="@+id/lblNombre"

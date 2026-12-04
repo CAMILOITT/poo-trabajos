@@ -13,6 +13,7 @@ public class Receta {
     private Date Fecha;
     private int TiempoEstimado;
     private Bitmap Imagen;
+    private String ImgRecurso;
     private int NumeroPorciones;
     private boolean EsDelUsuario;
     private int Valoracion;
@@ -21,7 +22,7 @@ public class Receta {
     private ArrayList<IngredienteReceta> ListaDeIngredientes;
     private ArrayList<Paso> ListaDePasos;
 
-    public Receta(int id, String nombre, String descripcion, String dificultad, Date fecha, int tiempoEstimado, Bitmap imagen, int numeroPorciones, boolean esDelUsuario, int valoracion, boolean esFavorita, Pais pais, ArrayList<IngredienteReceta> listaDeIngredientes, ArrayList<Paso> listaDePasos) {
+    public Receta(int id, String nombre, String descripcion, String dificultad, Date fecha, int tiempoEstimado, Bitmap imagen, String imgRecurso, int numeroPorciones, boolean esDelUsuario, int valoracion, boolean esFavorita, Pais pais, ArrayList<IngredienteReceta> listaDeIngredientes, ArrayList<Paso> listaDePasos) {
         this.Id = id;
         this.Nombre = nombre;
         this.Descripcion = descripcion;
@@ -29,6 +30,7 @@ public class Receta {
         this.Fecha = fecha;
         this.TiempoEstimado = tiempoEstimado;
         this.Imagen = imagen;
+        this.ImgRecurso = imgRecurso;
         this.NumeroPorciones = numeroPorciones;
         this.EsDelUsuario = esDelUsuario;
         this.Valoracion = valoracion;
@@ -64,6 +66,10 @@ public class Receta {
 
     public Bitmap getImagen() {
         return Imagen;
+    }
+
+    public String getImgRecurso() {
+        return ImgRecurso;
     }
 
     public int getNumeroPorciones() {
@@ -120,6 +126,10 @@ public class Receta {
 
     public void setImagen(Bitmap imagen) {
         this.Imagen = imagen;
+    }
+
+    public void setImgRecurso(String imgRecurso) {
+        this.ImgRecurso = imgRecurso;
     }
 
     public void setNumeroPorciones(int numeroPorciones) {

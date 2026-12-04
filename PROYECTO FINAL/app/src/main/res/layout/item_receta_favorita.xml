@@ -14,11 +14,13 @@
         android:layout_height="wrap_content"
         android:padding="12dp">
 
-        <View
-            android:id="@+id/viewColorImg"
+        <ImageView
+            android:id="@+id/ivImagen"
             android:layout_width="80dp"
             android:layout_height="80dp"
             android:background="@drawable/rounded_image_placeholder"
+            android:contentDescription="Foto de la receta"
+            android:scaleType="centerCrop"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -33,8 +35,8 @@
             android:textSize="18sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toStartOf="@+id/ivFavorito"
-            app:layout_constraintStart_toEndOf="@id/viewColorImg"
-            app:layout_constraintTop_toTopOf="@id/viewColorImg" />
+            app:layout_constraintStart_toEndOf="@id/ivImagen"
+            app:layout_constraintTop_toTopOf="@id/ivImagen" />
 
         <TextView
             android:id="@+id/tvInfoReceta"

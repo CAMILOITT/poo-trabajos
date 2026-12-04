@@ -19,11 +19,13 @@
         android:orientation="horizontal"
         android:padding="12dp">
 
-        <View
-            android:id="@+id/vColor"
+        <ImageView
+            android:id="@+id/imgReceta"
             android:layout_width="64dp"
             android:layout_height="64dp"
-            android:background="@color/verde_principal" />
+            android:background="@drawable/rounded_image_placeholder"
+            android:contentDescription="Foto de la receta"
+            android:scaleType="centerCrop" />
 
         <LinearLayout
             android:layout_width="0dp"

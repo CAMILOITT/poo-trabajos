@@ -2,8 +2,6 @@ package com.example.recetario.favoritos;
 
 import com.example.recetario.inicio.MainActivity;
 
-import android.graphics.Color;
-import android.graphics.drawable.GradientDrawable;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -41,13 +39,21 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.ViewHolder
         
         holder.tvBadge.setText(receta.esDelUsuario ? "Mía" : "Precargada");
         
-        int color = receta.id % 2 == 0 ? Color.parseColor("#E07A5F") : Color.parseColor("#81B29A");
-
-        GradientDrawable drawable = (GradientDrawable) holder.viewColor.getBackground();
-        drawable.setColor(color);
+        // la foto del usuario, la de la receta precargada o la de por defecto
+        if (receta.imagen != null) {
+            holder.ivImagen.setImageBitmap(receta.imagen);
+        } else if (receta.imgRecurso != null) {
+            int idImagen = holder.itemView.getResources().getIdentifier(receta.imgRecurso, "drawable", holder.itemView.getContext().getPackageName());
+            holder.ivImagen.setImageResource(idImagen);
+        } else {
+            holder.ivImagen.setImageResource(R.drawable.ic_sin_foto);
+        }
 
         // agregado al unir: tocar el corazon la quita de favoritos
         holder.ivFavorito.setOnClickListener(v -> ((MainActivity) v.getContext()).quitarFavorita(receta.id));
+
+        // agregado al unir: tocar la tarjeta abre el detalle
+        holder.itemView.setOnClickListener(v -> ((MainActivity) v.getContext()).abrirDetalle(receta.id));
     }
 
     @Override
@@ -57,15 +63,15 @@ public class RecetaAdapter extends RecyclerView.Adapter<RecetaAdapter.ViewHolder
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
         TextView tvNombre, tvInfo, tvBadge;
-        View viewColor;
-        ImageView ivFavorito;
+        ImageView ivImagen, ivFavorito;
 
         public ViewHolder(@NonNull View itemView) {
             super(itemView);
             tvNombre = itemView.findViewById(R.id.tvNombreReceta);
             tvInfo = itemView.findViewById(R.id.tvInfoReceta);
             tvBadge = itemView.findViewById(R.id.tvBadge);
-            viewColor = itemView.findViewById(R.id.viewColorImg);
+            ivImagen = itemView.findViewById(R.id.ivImagen);
+            ivImagen.setClipToOutline(true);
             ivFavorito = itemView.findViewById(R.id.ivFavorito);
         }
     }

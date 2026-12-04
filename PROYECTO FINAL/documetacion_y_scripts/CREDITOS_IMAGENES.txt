@@ -1,0 +1,496 @@
+CREDITOS DE IMAGENES - Recetario (Proyecto Final POO)
+
+Las fotos de las 70 recetas precargadas vienen de Wikimedia Commons
+(https://commons.wikimedia.org) y tienen licencia libre. Se recortaron a 4:3
+y se redujeron a 640x480. Estan en app/src/main/res/drawable-nodpi y la
+columna REC_ImgRecurso de RECETAS guarda el nombre de cada una.
+
+1. Locro de papa (Ecuador)
+   Archivo: img_locro_de_papa.jpg
+   Original: File:Locro de papa.jpg
+   Autor: J. Miers - User: (WT-shared) Jtesla16 at wts wikivoyage
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Locro_de_papa.jpg
+
+2. Encebollado (Ecuador)
+   Archivo: img_encebollado.jpg
+   Original: File:Semifinal del Campeonato del Encebollado en Esmeraldas 2015 (18062294436).jpg
+   Autor: Ministerio de Turismo Ecuador from Ecuador
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Semifinal_del_Campeonato_del_Encebollado_en_Esmeraldas_2015_(18062294436).jpg
+
+3. Ceviche de camarón (Ecuador)
+   Archivo: img_ceviche_de_camaron.jpg
+   Original: File:CEVICHE DE CAMARÓN ECUATORIANO.jpg
+   Autor: THEJORNAL
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:CEVICHE_DE_CAMAR%C3%93N_ECUATORIANO.jpg
+
+4. Seco de pollo (Ecuador)
+   Archivo: img_seco_de_pollo.jpg
+   Original: File:Seco de Pollo.jpg
+   Autor: Maryte Peralta
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Seco_de_Pollo.jpg
+
+5. Llapingachos (Ecuador)
+   Archivo: img_llapingachos.jpg
+   Original: File:Llapingachos. (40491622163).jpg
+   Autor: young shanahan from Bratislava, Slovakia
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Llapingachos._(40491622163).jpg
+
+6. Bolón de verde (Ecuador)
+   Archivo: img_bolon_de_verde.jpg
+   Original: File:Bolones de verde mixtos.jpg
+   Autor: Freddy eduardo
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Bolones_de_verde_mixtos.jpg
+
+7. Fritada (Ecuador)
+   Archivo: img_fritada.jpg
+   Original: File:Fritada.jpg
+   Autor: Meri.isa2606
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Fritada.jpg
+
+8. Encocado de pescado (Ecuador)
+   Archivo: img_encocado_de_pescado.jpg
+   Original: File:Encocado de camarones.jpg
+   Autor: Paulakindsvater
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Encocado_de_camarones.jpg
+
+9. Tigrillo (Ecuador)
+   Archivo: img_tigrillo.jpg
+   Original: File:Tigrillo Ecuador (gastronomía Ecuatoriana).jpg
+   Autor: Kevinmero
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Tigrillo_Ecuador_(gastronom%C3%ADa_Ecuatoriana).jpg
+
+10. Humitas (Ecuador)
+   Archivo: img_humitas.jpg
+   Original: File:Humitas.jpg
+   Autor: Ver enlace
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Humitas.jpg
+
+11. Colada morada (Ecuador)
+   Archivo: img_colada_morada.jpg
+   Original: File:COLADA MORADA Y GUAGUAS DE PAN (38016386062).jpg
+   Autor: Agencia de Noticias ANDES
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:COLADA_MORADA_Y_GUAGUAS_DE_PAN_(38016386062).jpg
+
+12. Menestra de lenteja con carne asada (Ecuador)
+   Archivo: img_menestra_de_lenteja_con_carne_asada.jpg
+   Original: File:Arroz, menestra y carne (gastronomía Ecuatoriana).jpg
+   Autor: Kevinmero
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Arroz,_menestra_y_carne_(gastronom%C3%ADa_Ecuatoriana).jpg
+
+13. Guatita (Ecuador)
+   Archivo: img_guatita.jpg
+   Original: File:Guatita (gastronomía Ecuatoriana).jpg
+   Autor: Kevinmero
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Guatita_(gastronom%C3%ADa_Ecuatoriana).jpg
+
+14. Sopa de quinua (Ecuador)
+   Archivo: img_sopa_de_quinua.jpg
+   Original: File:Sopa de quinua (gastronomía Ecuatoriana).jpg
+   Autor: Kevinmero
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Sopa_de_quinua_(gastronom%C3%ADa_Ecuatoriana).jpg
+
+15. Empanadas de viento (Ecuador)
+   Archivo: img_empanadas_de_viento.jpg
+   Original: File:Empanadas de viento (gastronomía Ecuatoriana).jpg
+   Autor: Kevinmero
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Empanadas_de_viento_(gastronom%C3%ADa_Ecuatoriana).jpg
+
+16. Ceviche de pescado (Perú)
+   Archivo: img_ceviche_de_pescado.jpg
+   Original: File:Ceviche peruano es inscrita en la Lista Representativa de Patrimonio Cultural Inmaterial de la Humanidad - 53381967964.jpg
+   Autor: MINISTERIO DE LA PRODUCCIÓN - PRODUCE
+   Licencia: Public domain
+   Enlace: https://commons.wikimedia.org/wiki/File:Ceviche_peruano_es_inscrita_en_la_Lista_Representativa_de_Patrimonio_Cultural_Inmaterial_de_la_Humanidad_-_53381967964.jpg
+
+17. Lomo saltado (Perú)
+   Archivo: img_lomo_saltado.jpg
+   Original: File:Lomo-saltado-perudelights.jpg
+   Autor: WikiHes
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Lomo-saltado-perudelights.jpg
+
+18. Ají de gallina (Perú)
+   Archivo: img_aji_de_gallina.jpg
+   Original: File:Ají de gallina.jpg
+   Autor: Feralbt
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina.jpg
+
+19. Causa limeña (Perú)
+   Archivo: img_causa_limena.jpg
+   Original: File:Causa a la Limeña (48836160237).jpg
+   Autor: F Delventhal from Outside Washington, D.C., US
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Causa_a_la_Lime%C3%B1a_(48836160237).jpg
+
+20. Ensalada de quinua (Perú)
+   Archivo: img_ensalada_de_quinua.jpg
+   Original: File:Quinoa Salad (5045982815).jpg
+   Autor: Geoff Peters from Vancouver, BC, Canada
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Quinoa_Salad_(5045982815).jpg
+
+21. Papa a la huancaína (Perú)
+   Archivo: img_papa_a_la_huancaina.jpg
+   Original: File:Papa a la huancaina.jpg
+   Autor: Feralbt
+   Licencia: CC BY 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Papa_a_la_huancaina.jpg
+
+22. Tacos al pastor (México)
+   Archivo: img_tacos_al_pastor.jpg
+   Original: File:(El Flaco) Al Pastor Tacos.jpg
+   Autor: City Foodsters
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:(El_Flaco)_Al_Pastor_Tacos.jpg
+
+23. Guacamole (México)
+   Archivo: img_guacamole.jpg
+   Original: File:Guacamole IMGP1271.jpg
+   Autor: Nikodem Nijaki
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg
+
+24. Chilaquiles verdes (México)
+   Archivo: img_chilaquiles_verdes.jpg
+   Original: File:Chilaquiles verdes con arroz y frijoles.jpg
+   Autor: Victorcgcia
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Chilaquiles_verdes_con_arroz_y_frijoles.jpg
+
+25. Pozole rojo (México)
+   Archivo: img_pozole_rojo.jpg
+   Original: File:Pozole rojo (2017).jpg
+   Autor: Ivette Degollado
+   Licencia: CC0
+   Enlace: https://commons.wikimedia.org/wiki/File:Pozole_rojo_(2017).jpg
+
+26. Enchiladas verdes (México)
+   Archivo: img_enchiladas_verdes.jpg
+   Original: File:Enchiladas verdes en Tonatico.jpg
+   Autor: Wotancito
+   Licencia: CC BY 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Enchiladas_verdes_en_Tonatico.jpg
+
+27. Bandeja paisa (Colombia)
+   Archivo: img_bandeja_paisa.jpg
+   Original: File:Bandeja paisa del Chocolos 30062011.jpg
+   Autor: Dtarazona
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Bandeja_paisa_del_Chocolos_30062011.jpg
+
+28. Ajiaco santafereño (Colombia)
+   Archivo: img_ajiaco_santafereno.jpg
+   Original: File:Ajiaco in Bogotá.jpg
+   Autor: Bernard Gagnon
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Ajiaco_in_Bogot%C3%A1.jpg
+
+29. Sancocho de gallina (Colombia)
+   Archivo: img_sancocho_de_gallina.jpg
+   Original: File:Sancocho de gallina.jpg
+   Autor: LUIS ANGEL CAMARGO from Bogotá, Colombia
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Sancocho_de_gallina.jpg
+
+30. Patacones con hogao (Colombia)
+   Archivo: img_patacones_con_hogao.jpg
+   Original: File:Tostones dominicanos.png
+   Autor: Dreth1
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Tostones_dominicanos.png
+
+31. Arepas reina pepiada (Venezuela)
+   Archivo: img_arepas_reina_pepiada.jpg
+   Original: File:Arepa-reina-pepiada-arepasdelgringo.jpg
+   Autor: Mitdralla
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Arepa-reina-pepiada-arepasdelgringo.jpg
+
+32. Pabellón criollo (Venezuela)
+   Archivo: img_pabellon_criollo.jpg
+   Original: File:Pabellón Criollo.jpg
+   Autor: Seamar31 at English Wikipedia
+   Licencia: Public domain
+   Enlace: https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Criollo.jpg
+
+33. Empanadas de carne (Argentina)
+   Archivo: img_empanadas_de_carne.jpg
+   Original: File:EMPANADAS SALTEÑAS (MANJAR NORTEÑO).jpg
+   Autor: Leonardovillada
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:EMPANADAS_SALTE%C3%91AS_(MANJAR_NORTE%C3%91O).jpg
+
+34. Asado con chimichurri (Argentina)
+   Archivo: img_asado_con_chimichurri.jpg
+   Original: File:Small Family Asado.jpg
+   Autor: Rldca
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Small_Family_Asado.jpg
+
+35. Milanesa napolitana (Argentina)
+   Archivo: img_milanesa_napolitana.jpg
+   Original: File:Milanesa napolitana (1).jpg
+   Autor: deramaenrama
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Milanesa_napolitana_(1).jpg
+
+36. Pastel de choclo (Chile)
+   Archivo: img_pastel_de_choclo.jpg
+   Original: File:Pastel de choclo casero.jpg
+   Autor: Maria Ignacia18
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Pastel_de_choclo_casero.jpg
+
+37. Sopaipillas (Chile)
+   Archivo: img_sopaipillas.jpg
+   Original: File:Sopaipillas made in Ankara.jpg
+   Autor: E4024
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Sopaipillas_made_in_Ankara.jpg
+
+38. Sopa de maní (Bolivia)
+   Archivo: img_sopa_de_mani.jpg
+   Original: File:Sopa de maní cochabambino, Bolivia.jpg
+   Autor: Isaacromanfl
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Sopa_de_man%C3%AD_cochabambino,_Bolivia.jpg
+
+39. Feijoada (Brasil)
+   Archivo: img_feijoada.jpg
+   Original: File:Feijoada à brasileira -02.jpg
+   Autor: Bradleyzm
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_brasileira_-02.jpg
+
+40. Pão de queijo (Brasil)
+   Archivo: img_pao_de_queijo.jpg
+   Original: File:Cheesebread.jpg
+   Autor: Murilo manzini
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Cheesebread.jpg
+
+41. Ropa vieja (Cuba)
+   Archivo: img_ropa_vieja.jpg
+   Original: File:Ropa vieja, arroz y plátano macho.jpg
+   Autor: ProtoplasmaKid
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Ropa_vieja,_arroz_y_pl%C3%A1tano_macho.jpg
+
+42. Paella valenciana (España)
+   Archivo: img_paella_valenciana.jpg
+   Original: File:01 Paella Valenciana original.jpg
+   Autor: Jan Harenburg
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg
+
+43. Tortilla de patatas (España)
+   Archivo: img_tortilla_de_patatas.jpg
+   Original: File:Tortilla de patata - San Sebastián.jpg
+   Autor: Kent Wang
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg
+
+44. Gazpacho (España)
+   Archivo: img_gazpacho.jpg
+   Original: File:Gazpacho Cazuela Barro.jpg
+   Autor: Bocadorada
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Gazpacho_Cazuela_Barro.jpg
+
+45. Gambas al ajillo (España)
+   Archivo: img_gambas_al_ajillo.jpg
+   Original: File:Gambas al ajillo.jpg
+   Autor: Javier Lastras from España/Spain
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo.jpg
+
+46. Espagueti a la carbonara (Italia)
+   Archivo: img_espagueti_a_la_carbonara.jpg
+   Original: File:Spaghetti alla Carbonara (Madrid).JPG
+   Autor: Tamorlan
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara_(Madrid).JPG
+
+47. Lasaña boloñesa (Italia)
+   Archivo: img_lasana_bolonesa.jpg
+   Original: File:Lasagne - stonesoup.jpg
+   Autor: jules / stonesoup
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg
+
+48. Risotto de hongos (Italia)
+   Archivo: img_risotto_de_hongos.jpg
+   Original: File:Mushroom risotto (3990739885).jpg
+   Autor: Karen and Brad Emerson
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Mushroom_risotto_(3990739885).jpg
+
+49. Pizza margarita (Italia)
+   Archivo: img_pizza_margarita.jpg
+   Original: File:Margherita Originale.JPG
+   Autor: Mario56
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG
+
+50. Tiramisú (Italia)
+   Archivo: img_tiramisu.jpg
+   Original: File:Classic Italian Tiramisu-3 (29989504485).jpg
+   Autor: Sharon Chen from Austin, United States
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg
+
+51. Ratatouille (Francia)
+   Archivo: img_ratatouille.jpg
+   Original: File:Ratatouille.jpg
+   Autor: Marcus Guimarães
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Ratatouille.jpg
+
+52. Crepes (Francia)
+   Archivo: img_crepes.jpg
+   Original: File:Fruit crepe served at a restaurant.jpg
+   Autor: Kaartic
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Fruit_crepe_served_at_a_restaurant.jpg
+
+53. Hamburguesa clásica (Estados Unidos)
+   Archivo: img_hamburguesa_clasica.jpg
+   Original: File:Cheeseburger.jpg
+   Autor: Renee Comet (photographer)
+   Licencia: Public domain
+   Enlace: https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg
+
+54. Pancakes (Estados Unidos)
+   Archivo: img_pancakes.jpg
+   Original: File:Pancake with maple syrup 1.jpg
+   Autor: Maffeth.opiana
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Pancake_with_maple_syrup_1.jpg
+
+55. Mac and cheese (Estados Unidos)
+   Archivo: img_mac_and_cheese.jpg
+   Original: File:Macaroni and cheese (2) (cropped).jpg
+   Autor: Sumeet Jain from San Francisco, USA
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Macaroni_and_cheese_(2)_(cropped).jpg
+
+56. Maki de salmón (Japón)
+   Archivo: img_maki_de_salmon.jpg
+   Original: File:Norwegia Roll Salmon Sushi.jpg
+   Autor: Gunawan Kartapranata
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Norwegia_Roll_Salmon_Sushi.jpg
+
+57. Pollo teriyaki (Japón)
+   Archivo: img_pollo_teriyaki.jpg
+   Original: File:Chicken teriyaki.jpg
+   Autor: Flickr.com user "Blue Lotus"
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Chicken_teriyaki.jpg
+
+58. Ramen de cerdo (Japón)
+   Archivo: img_ramen_de_cerdo.jpg
+   Original: File:Tonkotsu Ramen Special, Hakata Choten, Paris 001.jpg
+   Autor: Guilhem Vellut from Paris, France
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Tonkotsu_Ramen_Special,_Hakata_Choten,_Paris_001.jpg
+
+59. Arroz frito chino (China)
+   Archivo: img_arroz_frito_chino.jpg
+   Original: File:King prawns fried rice, Stir Fry by CK.jpg
+   Autor: Andy Li
+   Licencia: CC0
+   Enlace: https://commons.wikimedia.org/wiki/File:King_prawns_fried_rice,_Stir_Fry_by_CK.jpg
+
+60. Pollo agridulce (China)
+   Archivo: img_pollo_agridulce.jpg
+   Original: File:Sweet and Sour Chicken (28825811693).jpg
+   Autor: vagueonthehow from Tadcaster, York, England
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Sweet_and_Sour_Chicken_(28825811693).jpg
+
+61. Chaulafán de pollo (China)
+   Archivo: img_chaulafan_de_pollo.jpg
+   Original: File:Chalofan - Casa Dragón.jpg
+   Autor: Francesc Fort
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Chalofan_-_Casa_Drag%C3%B3n.jpg
+
+62. Pollo al curry (India)
+   Archivo: img_pollo_al_curry.jpg
+   Original: File:Indian Curry Chicken.jpg
+   Autor: Chowtimes.com
+   Licencia: Attribution
+   Enlace: https://commons.wikimedia.org/wiki/File:Indian_Curry_Chicken.jpg
+
+63. Dal de lentejas (India)
+   Archivo: img_dal_de_lentejas.jpg
+   Original: File:Dal Tadka-Delhi.jpg
+   Autor: AugustineKajur
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg
+
+64. Pad thai (Tailandia)
+   Archivo: img_pad_thai.jpg
+   Original: File:Phat Thai kung Chang Khien street stall.jpg
+   Autor: Takeaway
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg
+
+65. Ensalada griega (Grecia)
+   Archivo: img_ensalada_griega.jpg
+   Original: File:Greek Salad Choriatiki.jpg
+   Autor: https://www.flickr.com/photos/zone41/
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Greek_Salad_Choriatiki.jpg
+
+66. Hummus (Líbano)
+   Archivo: img_hummus.jpg
+   Original: File:Hummus from The Nile.jpg
+   Autor: Paul Goyette
+   Licencia: CC BY-SA 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Hummus_from_The_Nile.jpg
+
+67. Gallo pinto (Costa Rica)
+   Archivo: img_gallo_pinto.jpg
+   Original: File:Costa Rican Gallo Pinto.jpg
+   Autor: Legendre17
+   Licencia: CC BY 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Costa_Rican_Gallo_Pinto.jpg
+
+68. Pupusas de queso (El Salvador)
+   Archivo: img_pupusas_de_queso.jpg
+   Original: File:Plain pupusas revueltas.jpg
+   Autor: Jess Lander
+   Licencia: CC BY 2.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Plain_pupusas_revueltas.jpg
+
+69. Arroz con leche (Perú)
+   Archivo: img_arroz_con_leche.jpg
+   Original: File:Arroz con leche espolvoreado con canela molida.jpg
+   Autor: Juan Emilio Prades Bel
+   Licencia: CC BY-SA 4.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Arroz_con_leche_espolvoreado_con_canela_molida.jpg
+
+70. Quesadillas (México)
+   Archivo: img_quesadillas.jpg
+   Original: File:Chicken quesadilla 1.jpg
+   Autor: Skylark g
+   Licencia: CC BY-SA 3.0
+   Enlace: https://commons.wikimedia.org/wiki/File:Chicken_quesadilla_1.jpg
