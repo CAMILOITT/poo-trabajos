@@ -31,7 +31,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
             android:text="Nombre de la Receta"
-            android:textColor="#333333"
+            android:textColor="@color/texto"
             android:textSize="18sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toStartOf="@+id/ivFavorito"
@@ -44,7 +44,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:text="País · 0 kcal/porción"
-            android:textColor="#888888"
+            android:textColor="@color/gris_texto"
             android:textSize="14sp"
             app:layout_constraintEnd_toEndOf="@id/tvNombreReceta"
             app:layout_constraintStart_toStartOf="@id/tvNombreReceta"
@@ -55,11 +55,11 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:background="@drawable/bg_badge"
+            android:background="@color/verde_claro_liz"
             android:paddingHorizontal="8dp"
             android:paddingVertical="2dp"
             android:text="Precargada"
-            android:textColor="#00897B"
+            android:textColor="@color/verde_principal"
             android:textSize="12sp"
             app:layout_constraintStart_toStartOf="@id/tvNombreReceta"
             app:layout_constraintTop_toBottomOf="@id/tvInfoReceta" />
@@ -71,7 +71,7 @@
             android:src="@drawable/ic_heart_filled"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:tint="#00897B" />
+            app:tint="@color/verde_principal" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

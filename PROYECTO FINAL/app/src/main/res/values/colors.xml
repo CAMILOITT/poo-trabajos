@@ -4,11 +4,11 @@
     <color name="white">#FFFFFFFF</color>
 
     <!-- Paleta del prototipo -->
-    <color name="verde">#2A9D8F</color>
-    <color name="verde_claro">#DFF2EF</color>
-    <color name="fondo">#F6FAF9</color>
+    <color name="verde">#5B9A8B</color>
+    <color name="verde_claro">#E3F0EC</color>
+    <color name="fondo">#F5F5F5</color>
     <color name="texto">#264653</color>
-    <color name="texto_suave">#6B7F7C</color>
+    <color name="texto_suave">#6B7280</color>
     <color name="borde">#DCE7E5</color>
     <color name="rojo">#D66A6A</color>
 

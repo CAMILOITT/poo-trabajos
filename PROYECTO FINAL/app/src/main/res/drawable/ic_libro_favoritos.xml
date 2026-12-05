@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recetario abierto con corazon: encabezado de Favoritos (mismo estilo que Que cocino) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="60dp"
+    android:viewportWidth="110"
+    android:viewportHeight="92">
+
+    <!-- sombra -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M11,86 a44,4 0 1,0 88,0 a44,4 0 1,0 -88,0 Z" />
+
+    <!-- pagina izquierda -->
+    <path
+        android:fillColor="#FFFBF6EC"
+        android:strokeColor="#FFB89A6A"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M10,16 C26,10 44,12 55,20 L55,82 C44,74 26,72 10,78 Z" />
+
+    <!-- pagina derecha -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFB89A6A"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M100,16 C84,10 66,12 55,20 L55,82 C66,74 84,72 100,78 Z" />
+
+    <!-- renglones -->
+    <path
+        android:strokeColor="#FFC9AE80"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M18,30 L46,30 M18,40 L46,40 M18,50 L40,50 M18,60 L44,60 M64,64 L92,64" />
+
+    <!-- corazon -->
+    <group
+        android:translateX="62"
+        android:translateY="30"
+        android:scaleX="0.3"
+        android:scaleY="0.3">
+        <path
+            android:fillColor="#FFE07A6E"
+            android:pathData="M50,84 C30,68 6,52 6,30 C6,16 17,6 30,6 C39,6 46,11 50,18 C54,11 61,6 70,6 C83,6 94,16 94,30 C94,52 70,68 50,84 Z" />
+    </group>
+
+    <!-- marcapaginas -->
+    <path
+        android:fillColor="#FF5B9A8B"
+        android:pathData="M78,12 L78,30 L83,25 L88,30 L88,12 Z" />
+</vector>
