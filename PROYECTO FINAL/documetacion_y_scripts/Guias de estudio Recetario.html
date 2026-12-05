@@ -66,13 +66,18 @@ footer{text-align:center;color:var(--soft);font-size:13px;padding:0 16px 32px}
 <div class="tabs"><button class="on" data-g="g5">0 · El proyecto completo</button><button data-g="g1">1 · JDBC y SQLite en Android</button><button data-g="g2">2 · La clase BaseDatos</button><button data-g="g4">3 · De JFrame a Android</button><button data-g="g3">4 · UML y CDM</button></div>
 </div></header>
 <div class="wrap" id="g1w">
-<nav id="nav"><b>Contenido</b><ol id="toc5"><li><a href="#pr-1">1. Mapa del proyecto</a></li><li><a href="#pr-2">2. Base de datos: lo que cambió</a></li><li><a href="#pr-3">3. modelo/Receta.java</a></li><li><a href="#pr-4">4. datos/BaseDatos.java</a></li><li><a href="#pr-5">5. Pantalla Inicio (paquete inicio)</a></li><li><a href="#pr-6">6. Pantalla Favoritos (paquete favoritos)</a></li><li><a href="#pr-7">7. Pantalla Crear receta (paquete crearreceta)</a></li><li><a href="#pr-8">8. Pantalla Detalle receta (paquete detallereceta)</a></li><li><a href="#pr-9">9. Recursos (res) nuevos</a></li><li><a href="#pr-10">10. Preguntas que te pueden hacer</a></li></ol><ol id="toc1" style="display:none"><li><a href="#jdbc-1-mapa-general">1. Mapa general</a></li><li><a href="#jdbc-2-jdbc-pieza-por-pieza-java-de-escritorio">2. JDBC pieza por pieza (Java de escritorio)</a></li><li><a href="#jdbc-3-flujo-completo-en-jdbc">3. Flujo completo en JDBC</a></li><li><a href="#jdbc-4-sqlite-en-android-pieza-por-pieza">4. SQLite en Android pieza por pieza</a></li><li><a href="#jdbc-5-flujo-completo-en-android-con-el-recetario">5. Flujo completo en Android (con el Recetario)</a></li><li><a href="#jdbc-6-tabla-de-equivalencias-jdbc-android">6. Tabla de equivalencias JDBC ↔ Android</a></li><li><a href="#jdbc-7-errores-comunes">7. Errores comunes</a></li><li><a href="#jdbc-8-autoevaluaci-n">8. Autoevaluación</a></li></ol><ol id="toc2" style="display:none"><li><a href="#bd-1-qu-hace-la-clase">1. Qué hace la clase</a></li><li><a href="#bd-2-el-c-digo-completo">2. El código completo</a></li><li><a href="#bd-3-parte-por-parte">3. Parte por parte</a></li><li><a href="#bd-4-ejecutarscript-l-nea-por-l-nea">4. ejecutarScript línea por línea</a></li><li><a href="#bd-5-las-consultas-de-cat-logos">5. Las consultas de catálogos</a></li><li><a href="#bd-6-preguntas-que-te-pueden-hacer">6. Preguntas que te pueden hacer</a></li></ol><ol id="toc4" style="display:none"><li><a href="#sw-1-mapa-general">1. Mapa general</a></li><li><a href="#sw-2-equivalencias-de-nombres">2. Equivalencias de nombres</a></li><li><a href="#sw-3-c-mo-funciona-la-interfaz">3. Cómo funciona la interfaz</a></li><li><a href="#sw-4-eventos-ciclo-de-vida-y-navegaci-n">4. Eventos, ciclo de vida y navegación</a></li><li><a href="#sw-5-listas-combos-y-filas">5. Listas, combos y filas</a></li><li><a href="#sw-6-la-pantalla-crear-receta-control-por-control">6. La pantalla Crear receta, control por control</a></li><li><a href="#sw-7-autoevaluaci-n">7. Autoevaluación</a></li></ol><ol id="toc3" style="display:none"><li><a href="#dg-uml">1. Diagrama de clases (UML)</a></li><li><a href="#dg-cdm">2. Modelo conceptual (CDM)</a></li></ol></nav>
+<nav id="nav"><b>Contenido</b><ol id="toc5"><li><a href="#pr-1">1. Mapa del proyecto</a></li><li><a href="#pr-2">2. Base de datos: lo que cambió</a></li><li><a href="#pr-3">3. modelo/Receta.java</a></li><li><a href="#pr-4">4. datos/BaseDatos.java</a></li><li><a href="#pr-5">5. Pantalla Inicio (paquete inicio)</a></li><li><a href="#pr-6">6. Pantalla Favoritos (paquete favoritos)</a></li><li><a href="#pr-7">7. Pantalla Crear receta (paquete crearreceta)</a></li><li><a href="#pr-8">8. Pantalla Detalle receta (paquete detallereceta)</a></li><li><a href="#pr-9">9. Pantalla ¿Qué cocino? (paquete quecocino)</a></li><li><a href="#pr-10">10. Recursos (res) nuevos</a></li><li><a href="#pr-11">11. Preguntas que te pueden hacer</a></li></ol><ol id="toc1" style="display:none"><li><a href="#jdbc-1-mapa-general">1. Mapa general</a></li><li><a href="#jdbc-2-jdbc-pieza-por-pieza-java-de-escritorio">2. JDBC pieza por pieza (Java de escritorio)</a></li><li><a href="#jdbc-3-flujo-completo-en-jdbc">3. Flujo completo en JDBC</a></li><li><a href="#jdbc-4-sqlite-en-android-pieza-por-pieza">4. SQLite en Android pieza por pieza</a></li><li><a href="#jdbc-5-flujo-completo-en-android-con-el-recetario">5. Flujo completo en Android (con el Recetario)</a></li><li><a href="#jdbc-6-tabla-de-equivalencias-jdbc-android">6. Tabla de equivalencias JDBC ↔ Android</a></li><li><a href="#jdbc-7-errores-comunes">7. Errores comunes</a></li><li><a href="#jdbc-8-autoevaluaci-n">8. Autoevaluación</a></li></ol><ol id="toc2" style="display:none"><li><a href="#bd-1-qu-hace-la-clase">1. Qué hace la clase</a></li><li><a href="#bd-2-el-c-digo-completo">2. El código completo</a></li><li><a href="#bd-3-parte-por-parte">3. Parte por parte</a></li><li><a href="#bd-4-ejecutarscript-l-nea-por-l-nea">4. ejecutarScript línea por línea</a></li><li><a href="#bd-5-las-consultas-de-cat-logos">5. Las consultas de catálogos</a></li><li><a href="#bd-6-preguntas-que-te-pueden-hacer">6. Preguntas que te pueden hacer</a></li></ol><ol id="toc4" style="display:none"><li><a href="#sw-1-mapa-general">1. Mapa general</a></li><li><a href="#sw-2-equivalencias-de-nombres">2. Equivalencias de nombres</a></li><li><a href="#sw-3-c-mo-funciona-la-interfaz">3. Cómo funciona la interfaz</a></li><li><a href="#sw-4-eventos-ciclo-de-vida-y-navegaci-n">4. Eventos, ciclo de vida y navegación</a></li><li><a href="#sw-5-listas-combos-y-filas">5. Listas, combos y filas</a></li><li><a href="#sw-6-la-pantalla-crear-receta-control-por-control">6. La pantalla Crear receta, control por control</a></li><li><a href="#sw-7-autoevaluaci-n">7. Autoevaluación</a></li></ol><ol id="toc3" style="display:none"><li><a href="#dg-uml">1. Diagrama de clases (UML)</a></li><li><a href="#dg-cdm">2. Modelo conceptual (CDM)</a></li></ol></nav>
 <main>
-<article class="guia on" id="g5"><h2>El proyecto completo: código e interfaces</h2><p>Esta guía recorre el proyecto unido <b>pantalla por pantalla</b>: el XML de cada interfaz, el código completo de cada clase, qué hace cada componente y de dónde sale cada dato. <b>Las líneas resaltadas en amarillo</b> en el código son las <b>nuevas o cambiadas</b> en las últimas actualizaciones (fotos, diseño del prototipo y buscador de Favoritos), y las cajas <span class="nuevo">NUEVO</span> explican qué se agregó y por qué.</p>
+<article class="guia on" id="g5"><h2>El proyecto completo: código e interfaces</h2><p>Esta guía recorre el proyecto unido <b>pantalla por pantalla</b>: el XML de cada interfaz, el código completo de cada clase, qué hace cada componente y de dónde sale cada dato. <b>Las líneas resaltadas en amarillo</b> en el código son las <b>nuevas o cambiadas</b> en las últimas actualizaciones (fotos, diseño del prototipo, buscador de Favoritos y la pantalla ¿Qué cocino?), y las cajas <span class="nuevo">NUEVO</span> explican qué se agregó y por qué.</p>
 <h2 id="pr-1">1. Mapa del proyecto</h2>
 
-<p>La app <b>Recetario</b> es un solo proyecto de Android Studio (Java + SQLite) que une el trabajo de los tres: la lista de <b>Recetas</b> de Liz, la pantalla de <b>Favoritos</b> de Camilo y las pantallas <b>Crear receta</b> y <b>Detalle receta</b>. Está en <code>PROYECTO FINAL</code> y el código va ordenado <b>por pantalla</b>: cada pantalla tiene su carpeta y su propio adapter.</p>
-<div class="caja-nuevo"><b>Qué cambió desde la última guía (28/11)</b><ul>
+<p>La app <b>Recetario</b> es un solo proyecto de Android Studio (Java + SQLite) que une el trabajo del grupo: la lista de <b>Recetas</b> de Liz, la pantalla de <b>Favoritos</b> de Camilo, las pantallas <b>Crear receta</b> y <b>Detalle receta</b> y la pestaña <b>¿Qué cocino?</b> de Liz. Está en <code>PROYECTO FINAL</code> y el código va ordenado <b>por pantalla</b>: cada pantalla tiene su carpeta y su propio adapter.</p>
+<div class="caja-nuevo"><b>Lo último (05/12): ¿Qué cocino?</b><ul>
+<li>La tercera pestaña ya no dice "Próximamente...": Liz hizo el paquete <code>quecocino</code> y su panel <code>panel_que_cocino.xml</code>. Marcas los ingredientes que tienes y te dice qué recetas puedes cocinar y cuántos de sus ingredientes tienes (sección 9).</li>
+<li>Correcciones: los ingredientes marcados <b>suben al frente</b> de la lista, los resultados muestran también la <b>foto que tomó el usuario</b> y se <b>vuelven a buscar</b> al regresar del detalle o de crear una receta.</li>
+<li>Liz unificó los colores (<code>verde_principal</code>, <code>verde_claro_liz</code>, <code>gris_texto</code>) y cambió el corazón del encabezado de Favoritos por un libro (<code>ic_libro_favoritos</code>).</li>
+</ul></div>
+<div class="caja-nuevo"><b>Qué cambió desde la guía del 28/11</b><ul>
 <li>Se unieron los 3 proyectos en uno solo y se ordenó en paquetes por pantalla (<code>inicio</code>, <code>favoritos</code>, <code>crearreceta</code>, <code>detallereceta</code>, <code>datos</code>, <code>modelo</code>).</li>
 <li>Pantalla nueva <b>Detalle receta</b> con gráfico de pastel, Me gusta / No me gusta / Favorita, <b>Editar</b> y <b>Deshacer cambios</b>.</li>
 <li>Favoritos con <b>buscador</b> y chips <b>Recientes</b> / <b>A-Z</b> (columna nueva <code>REC_FechaFavorita</code>).</li>
@@ -89,6 +94,8 @@ footer{text-align:center;color:var(--soft);font-size:13px;padding:0 16px 32px}
 │   ├── favoritos/               RecetaAdapter, RecetaCRUD, RecetaConPais (Camilo)
 │   ├── crearreceta/             CraerRecetasActivity
 │   ├── detallereceta/           DetalleRecetaActivity, GraficoPastel
+│   ├── quecocino/               NUEVO (Liz): QueCocinoDAO, IngredienteAdapter, ResultadoAdapter,
+│   │                            OpcionIngrediente, RecetaCoincidencia
 │   ├── datos/                   BaseDatos (SQLiteOpenHelper)
 │   └── modelo/                  Pais, Receta, Ingrediente, IngredienteReceta,
 │                                UnidadMedida, Paso, EquipoCocina, EquipoPaso
@@ -102,17 +109,18 @@ footer{text-align:center;color:var(--soft);font-size:13px;padding:0 16px 32px}
 <h3>Cómo se conectan las pantallas</h3>
 <figure class="diagrama"><svg viewBox="0 0 760 300" role="img" aria-label="Navegacion entre pantallas" font-family="inherit" font-size="13">
 <defs><marker id="fl5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk"/></marker></defs>
-<g class="bx"><rect x="20" y="40" width="230" height="150" rx="10"/><rect x="500" y="30" width="240" height="70" rx="10"/><rect x="500" y="170" width="240" height="70" rx="10"/></g>
-<rect class="acc" x="36" y="80" width="198" height="34" rx="6"/><rect class="acc" x="36" y="124" width="198" height="34" rx="6"/>
+<g class="bx"><rect x="20" y="40" width="230" height="200" rx="10"/><rect x="500" y="30" width="240" height="70" rx="10"/><rect x="500" y="170" width="240" height="70" rx="10"/></g>
+<rect class="acc" x="36" y="74" width="198" height="32" rx="6"/><rect class="acc" x="36" y="114" width="198" height="32" rx="6"/><rect class="acc" x="36" y="154" width="198" height="32" rx="6"/>
 <g class="ln" fill="none" stroke-width="1.4"><path d="M250 90H495" marker-end="url(#fl5)"/><path d="M250 140C380 140 380 205 495 205" marker-end="url(#fl5)"/><path d="M620 100V165" marker-end="url(#fl5)"/></g>
-<g class="t1" text-anchor="middle"><text x="135" y="62" font-weight="600">MainActivity (inicio)</text><text x="135" y="102">Panel Recetas (Liz)</text><text x="135" y="146">Panel Favoritos (Camilo)</text><text x="620" y="62" font-weight="600">DetalleRecetaActivity</text><text x="620" y="202" font-weight="600">CraerRecetasActivity</text></g>
-<g class="t2" font-size="11.5" text-anchor="middle"><text x="135" y="182">barra de abajo cambia el panel</text><text x="372" y="82">tocar una tarjeta (idReceta)</text><text x="372" y="190">boton +</text><text x="620" y="84">foto, macros, Editar, Deshacer</text><text x="676" y="136">Editar (idReceta)</text><text x="620" y="224">nueva o editar + foto</text></g>
+<g class="t1" text-anchor="middle"><text x="135" y="62" font-weight="600">MainActivity (inicio)</text><text x="135" y="95">Panel Recetas (Liz)</text><text x="135" y="135">Panel Favoritos (Camilo)</text><text x="135" y="175">Panel ¿Qué cocino? (Liz)</text><text x="620" y="62" font-weight="600">DetalleRecetaActivity</text><text x="620" y="202" font-weight="600">CraerRecetasActivity</text></g>
+<g class="t2" font-size="11.5" text-anchor="middle"><text x="135" y="220">barra de abajo cambia el panel</text><text x="372" y="82">tocar una tarjeta (idReceta)</text><text x="372" y="190">boton +</text><text x="620" y="84">foto, macros, Editar, Deshacer</text><text x="676" y="136">Editar (idReceta)</text><text x="620" y="224">nueva o editar + foto</text></g>
 </svg><figcaption>Las 3 activities del Manifest y cómo se abren</figcaption></figure>
 <p>Las pantallas se abren con un <code>Intent</code>. Para decirle al Detalle o a Crear qué receta usar se manda el id con <code>intent.putExtra("idReceta", id)</code> y la otra pantalla lo lee con <code>getIntent().getIntExtra("idReceta", -1)</code>.</p>
 <h3>De dónde sale cada dato</h3>
 <div class="tbl"><table><tr><th>Pantalla</th><th>Lee con</th><th>Clase que devuelve</th><th>Tabla</th></tr>
 <tr><td>Recetas (Liz)</td><td><code>RecetaDAO</code></td><td><code>ArrayList&lt;Receta&gt;</code></td><td>RECETAS + PAISES + INGREDIENTES_X_RECETAS</td></tr>
 <tr><td>Favoritos (Camilo)</td><td><code>RecetaCRUD</code></td><td><code>List&lt;RecetaConPais&gt;</code></td><td>RECETAS + PAISES</td></tr>
+<tr><td>¿Qué cocino? (Liz) <span class="nuevo">NUEVO</span></td><td><code>QueCocinoDAO</code></td><td><code>ArrayList&lt;OpcionIngrediente&gt;</code> y <code>ArrayList&lt;RecetaCoincidencia&gt;</code></td><td>INGREDIENTES + INGREDIENTES_X_RECETAS + RECETAS</td></tr>
 <tr><td>Detalle receta</td><td><code>BaseDatos.obtenerReceta</code></td><td><code>Receta</code> completa</td><td>todas</td></tr>
 <tr><td>Crear / Editar</td><td><code>BaseDatos</code> (catálogos, guardar, actualizar)</td><td><code>Pais</code>, <code>Ingrediente</code>, <code>UnidadMedida</code></td><td>todas</td></tr></table></div>
 
@@ -977,10 +985,12 @@ public class BaseDatos extends SQLiteOpenHelper {
 
 <h2 id="pr-5">5. Pantalla Inicio (paquete inicio)</h2>
 
-<p>Es la pantalla que abre la app (<code>LAUNCHER</code> en el Manifest). Un solo layout, <code>activity_main.xml</code>, tiene <b>dos paneles</b> uno encima del otro: el de <b>Recetas</b> (Liz) y el de <b>Favoritos</b> (Camilo). La barra de abajo muestra uno y esconde el otro con <code>setVisibility</code>.</p>
+<p>Es la pantalla que abre la app (<code>LAUNCHER</code> en el Manifest). Un solo layout, <code>activity_main.xml</code>, tiene <b>tres paneles</b> uno encima del otro: el de <b>Recetas</b> (Liz), el de <b>Favoritos</b> (Camilo) y el de <b>¿Qué cocino?</b> (Liz, traído con <code>&lt;include&gt;</code>). La barra de abajo muestra uno y esconde los otros con <code>setVisibility</code>.</p>
 <div class="caja-nuevo"><b>Lo nuevo en Inicio</b><ul>
 <li><b>Encabezado de Recetas</b> con subtítulo "Cocina, disfruta, repite ♡", gorro de chef y una ramita (como el prototipo).</li>
-<li><b>Encabezado de Favoritos</b> más alto, con subtítulo "Tus recetas guardadas" y un corazón blanco.</li>
+<li><b>Encabezado de Favoritos</b> más alto, con subtítulo "Tus recetas guardadas" y el dibujo de un libro (<code>ic_libro_favoritos</code>, lo puso Liz en lugar del corazón blanco).</li>
+<li><b>Panel ¿Qué cocino?</b>: <code>&lt;include android:id="@+id/layQueCocino" layout="@layout/panel_que_cocino"&gt;</code> y en MainActivity <code>verQueCocino()</code>, <code>configurarQueCocino()</code>, <code>buscarRecetasQc()</code> y <code>cambiarFavoritaQc()</code>. Se borró <code>verVacio()</code> porque ya nadie lo llamaba.</li>
+<li>Colores con nombre en vez de códigos sueltos (<code>@color/verde_principal</code>, <code>@color/gris_texto</code>, <code>@color/texto</code>).</li>
 <li><b>Buscador y chips Recientes / A-Z</b> en Favoritos.</li>
 <li><b>Fotos</b> en las tarjetas de las dos listas.</li>
 <li>Mensaje de Favoritos vacío con el dibujo de una olla.</li>
@@ -1044,13 +1054,13 @@ public class BaseDatos extends SQLiteOpenHelper {
 <span class="nv">                    android:layout_width="30dp"</span>
 <span class="nv">                    android:layout_height="36dp"</span>
 <span class="nv">                    android:layout_gravity="bottom|end"</span>
-<span class="nv">                    android:layout_marginEnd="92dp"</span>
+<span class="nv">                    android:layout_marginEnd="100dp"</span>
 <span class="nv">                    android:contentDescription="@null"</span>
 <span class="nv">                    android:src="@drawable/ic_ramita" /&gt;</span>
 
 <span class="nv">                &lt;ImageView</span>
-<span class="nv">                    android:layout_width="62dp"</span>
-<span class="nv">                    android:layout_height="45dp"</span>
+<span class="nv">                    android:layout_width="72dp"</span>
+<span class="nv">                    android:layout_height="58dp"</span>
 <span class="nv">                    android:layout_gravity="center_vertical|end"</span>
 <span class="nv">                    android:layout_marginEnd="24dp"</span>
 <span class="nv">                    android:contentDescription="@null"</span>
@@ -1157,7 +1167,7 @@ public class BaseDatos extends SQLiteOpenHelper {
             android:id="@+id/topBar"
             android:layout_width="match_parent"
 <span class="nv">            android:layout_height="96dp"</span>
-            android:background="#339989"
+<span class="nv">            android:background="@color/verde_principal"</span>
             app:layout_constraintTop_toTopOf="parent" /&gt;
 
         &lt;TextView
@@ -1186,15 +1196,14 @@ public class BaseDatos extends SQLiteOpenHelper {
 
 <span class="nv">        &lt;ImageView</span>
 <span class="nv">            android:id="@+id/ivCorazonTitulo"</span>
-<span class="nv">            android:layout_width="44dp"</span>
-<span class="nv">            android:layout_height="44dp"</span>
-<span class="nv">            android:layout_marginEnd="24dp"</span>
+<span class="nv">            android:layout_width="72dp"</span>
+<span class="nv">            android:layout_height="60dp"</span>
+<span class="nv">            android:layout_marginEnd="20dp"</span>
 <span class="nv">            android:contentDescription="@null"</span>
-<span class="nv">            android:src="@drawable/ic_heart_filled"</span>
+<span class="nv">            android:src="@drawable/ic_libro_favoritos"</span>
 <span class="nv">            app:layout_constraintBottom_toBottomOf="@id/topBar"</span>
 <span class="nv">            app:layout_constraintEnd_toEndOf="parent"</span>
-<span class="nv">            app:layout_constraintTop_toTopOf="@id/topBar"</span>
-<span class="nv">            app:tint="@color/white" /&gt;</span>
+<span class="nv">            app:layout_constraintTop_toTopOf="@id/topBar" /&gt;</span>
 
 <span class="nv">        &lt;!-- buscador de favoritas (igual al de la pantalla Recetas) --&gt;</span>
         &lt;EditText
@@ -1263,14 +1272,23 @@ public class BaseDatos extends SQLiteOpenHelper {
 <span class="nv">            android:gravity="center"</span>
             android:text="Toca ♥ en una receta para guardarla aquí"
 <span class="nv">            android:drawableTop="@drawable/ic_olla"</span>
-            android:textColor="#888888"
+<span class="nv">            android:textColor="@color/gris_texto"</span>
             android:textSize="14sp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent" /&gt;
     &lt;/androidx.constraintlayout.widget.ConstraintLayout&gt;
 
-    &lt;!-- ===== Panel Que cocino (pendiente, igual al proyecto de Favoritos) ===== --&gt;
+<span class="nv">    &lt;!-- ===== Panel Que cocino (interfaz de Liz) ===== --&gt;</span>
+<span class="nv">    &lt;include</span>
+<span class="nv">        android:id="@+id/layQueCocino"</span>
+<span class="nv">        layout="@layout/panel_que_cocino"</span>
+<span class="nv">        android:layout_width="match_parent"</span>
+<span class="nv">        android:layout_height="0dp"</span>
+<span class="nv">        android:visibility="gone"</span>
+<span class="nv">        app:layout_constraintBottom_toTopOf="@+id/bottomNavigationView"</span>
+<span class="nv">        app:layout_constraintTop_toTopOf="parent" /&gt;</span>
+
     &lt;TextView
         android:id="@+id/tvEmpty"
         android:layout_width="wrap_content"
@@ -1304,12 +1322,13 @@ public class BaseDatos extends SQLiteOpenHelper {
 <tr><td><code>rvRecetas</code></td><td>RecyclerView</td><td>La lista de tarjetas <code>item_receta</code></td><td><code>configurarLista()</code> con <code>inicio.RecetaAdapter</code></td></tr>
 <tr><td><code>btnAgregar</code></td><td>FloatingActionButton</td><td>El botón + abre Crear receta</td><td><code>abrirCrearReceta()</code></td></tr>
 <tr><td><code>layoutFavoritos</code></td><td>ConstraintLayout</td><td>Panel de Favoritos (Camilo)</td><td><code>verFavoritos()</code></td></tr>
-<tr><td><code>topBar</code>, <code>tvTitle</code>, <code>tvSubtitulo</code>, <code>ivCorazonTitulo</code> <span class="nuevo">NUEVO</span></td><td>View, TextView, ImageView</td><td>Encabezado de Favoritos: la barra subió de 64 a 96dp para que entre el subtítulo; el corazón usa <code>ic_heart_filled</code> pintado de blanco con <code>app:tint</code>.</td><td>Solo diseño</td></tr>
+<tr><td><code>topBar</code>, <code>tvTitle</code>, <code>tvSubtitulo</code>, <code>ivCorazonTitulo</code> <span class="nuevo">NUEVO</span></td><td>View, TextView, ImageView</td><td>Encabezado de Favoritos: la barra subió de 64 a 96dp para que entre el subtítulo. <code>ivCorazonTitulo</code> ahora muestra <code>ic_libro_favoritos</code> (72x60dp, ya trae sus colores, por eso no lleva <code>tint</code>).</td><td>Solo diseño</td></tr>
 <tr><td><code>etBuscarFavoritos</code> <span class="nuevo">NUEVO</span></td><td>EditText</td><td>Buscador de favoritas (copia del de Liz)</td><td><code>configurarBuscadorFavoritos()</code></td></tr>
 <tr><td><code>scrOrdenFavoritos</code> / <code>cgOrdenFavoritos</code> / <code>chipRecientes</code> / <code>chipAlfabeto</code> <span class="nuevo">NUEVO</span></td><td>HorizontalScrollView + ChipGroup</td><td>Orden de las favoritas. <code>selectionRequired</code> hace que siempre haya uno marcado.</td><td><code>cargarRecetasFavoritas()</code></td></tr>
 <tr><td><code>rvFavoritos</code></td><td>RecyclerView</td><td>Tarjetas <code>item_receta_favorita</code></td><td><code>favoritos.RecetaAdapter</code></td></tr>
 <tr><td><code>tvHint</code></td><td>TextView</td><td>Mensaje cuando no hay favoritas. <span class="nuevo">NUEVO</span>: <code>drawableTop="@drawable/ic_olla"</code> pone el dibujo de la olla encima del texto sin código extra.</td><td><code>cargarRecetasFavoritas()</code></td></tr>
-<tr><td><code>tvEmpty</code></td><td>TextView</td><td>"Próximamente..." de la pestaña ¿Qué cocino?</td><td><code>verVacio()</code></td></tr>
+<tr><td><code>layQueCocino</code> <span class="nuevo">NUEVO</span></td><td>include</td><td>Mete aquí todo <code>panel_que_cocino.xml</code>. Empieza escondido (<code>gone</code>) y va de arriba hasta la barra de abajo, igual que los otros paneles.</td><td><code>verQueCocino()</code>; sus componentes los busca <code>configurarQueCocino()</code></td></tr>
+<tr><td><code>tvEmpty</code></td><td>TextView</td><td>Era el "Próximamente..." de ¿Qué cocino?. Ya no se muestra nunca: los <code>ver...()</code> solo lo esconden.</td><td><code>verRecetas / verFavoritos / verQueCocino</code></td></tr>
 <tr><td><code>bottomNavigationView</code></td><td>BottomNavigationView</td><td>Las 3 pestañas (menú <code>bottom_nav_menu.xml</code>). <span class="nuevo">ARREGLO</span>: antes tenía alto fijo de 64dp y además el componente le sumaba el espacio de la barra del sistema, así que el ícono se montaba sobre el texto. Ahora es <code>wrap_content</code> y <code>paddingBottomSystemWindowInsets="false"</code> (ese espacio ya lo pone <code>main</code>).</td><td><code>configurarNavegacion()</code></td></tr></table></div>
 <h3>5.2 MainActivity.java</h3>
 <p class="arch">Archivo <code>app/src/main/java/com/example/recetario/inicio/MainActivity.java</code></p><pre><code class="language-java">package com.example.recetario.inicio;
@@ -1327,6 +1346,7 @@ import android.text.TextWatcher;
 import android.view.View;
 import android.widget.EditText;
 import android.widget.TextView;
+<span class="nv">import android.widget.Button;</span>
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -1335,6 +1355,7 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+<span class="nv">import androidx.recyclerview.widget.GridLayoutManager;</span>
 
 import com.example.recetario.favoritos.RecetaCRUD;
 import com.example.recetario.favoritos.RecetaConPais;
@@ -1342,6 +1363,10 @@ import com.example.recetario.modelo.Receta;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.chip.ChipGroup;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
+<span class="nv">import com.example.recetario.quecocino.IngredienteAdapter;</span>
+<span class="nv">import com.example.recetario.quecocino.QueCocinoDAO;</span>
+<span class="nv">import com.example.recetario.quecocino.RecetaCoincidencia;</span>
+<span class="nv">import com.example.recetario.quecocino.ResultadoAdapter;</span>
 
 import java.util.ArrayList;
 import java.util.List;
@@ -1365,6 +1390,11 @@ public class MainActivity extends AppCompatActivity {
     private View layoutFavoritos;
 <span class="nv">    private EditText etBuscarFavoritos;</span>
 <span class="nv">    private ChipGroup cgOrdenFavoritos;</span>
+<span class="nv">    private QueCocinoDAO queCocinoDAO;</span>
+<span class="nv">    private View layQueCocino;</span>
+<span class="nv">    private IngredienteAdapter adaptadorIngredientes;</span>
+<span class="nv">    private ResultadoAdapter adaptadorResultados;</span>
+<span class="nv">    private TextView lblCantidadResultados, lblSinResultadosQc;</span>
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -1382,6 +1412,7 @@ public class MainActivity extends AppCompatActivity {
         configurarBuscador();
         configurarFiltros();
 <span class="nv">        configurarBuscadorFavoritos();</span>
+<span class="nv">        configurarQueCocino();</span>
         configurarNavegacion();
 
         // el boton + solo llama al metodo
@@ -1401,6 +1432,7 @@ public class MainActivity extends AppCompatActivity {
         baseDatos.getReadableDatabase();
         recetaDAO = new RecetaDAO(baseDatos);
         recetaCRUD = new RecetaCRUD(baseDatos);
+<span class="nv">        queCocinoDAO = new QueCocinoDAO(baseDatos);</span>
     }
 
     // ===== pantalla Recetas (logica de Liz) =====
@@ -1492,6 +1524,7 @@ public class MainActivity extends AppCompatActivity {
         layRecetas.setVisibility(View.VISIBLE);
         layoutFavoritos.setVisibility(View.GONE);
         tvEmpty.setVisibility(View.GONE);
+<span class="nv">        layQueCocino.setVisibility(View.GONE);</span>
     }
 
     private void verFavoritos() {
@@ -1499,13 +1532,75 @@ public class MainActivity extends AppCompatActivity {
         layoutFavoritos.setVisibility(View.VISIBLE);
         tvEmpty.setVisibility(View.GONE);
 <span class="nv">        cargarRecetasFavoritas();</span>
+<span class="nv">        layQueCocino.setVisibility(View.GONE);</span>
     }
 
-    private void verVacio() {
+<span class="nv">    private void verQueCocino() {</span>
         layRecetas.setVisibility(View.GONE);
         layoutFavoritos.setVisibility(View.GONE);
-        tvEmpty.setVisibility(View.VISIBLE);
+<span class="nv">        tvEmpty.setVisibility(View.GONE);</span>
+<span class="nv">        layQueCocino.setVisibility(View.VISIBLE);</span>
     }
+
+<span class="nv">    private void configurarQueCocino() {</span>
+<span class="nv">        layQueCocino = findViewById(R.id.layQueCocino);</span>
+<span class="nv">        lblCantidadResultados = findViewById(R.id.lblCantidadResultados);</span>
+<span class="nv">        lblSinResultadosQc = findViewById(R.id.lblSinResultadosQc);</span>
+
+<span class="nv">        //ingredientes en dos columnas</span>
+<span class="nv">        RecyclerView rvIngredientes = findViewById(R.id.rvIngredientes);</span>
+<span class="nv">        rvIngredientes.setLayoutManager(new GridLayoutManager(this, 2));</span>
+<span class="nv">        adaptadorIngredientes = new IngredienteAdapter(queCocinoDAO.buscarIngredientes(""));</span>
+<span class="nv">        rvIngredientes.setAdapter(adaptadorIngredientes);</span>
+
+<span class="nv">        //resultados uno debajo del otro</span>
+<span class="nv">        RecyclerView rvResultados = findViewById(R.id.rvResultados);</span>
+<span class="nv">        rvResultados.setLayoutManager(new LinearLayoutManager(this));</span>
+<span class="nv">        adaptadorResultados = new ResultadoAdapter(new ArrayList&lt;&gt;(), this);</span>
+<span class="nv">        rvResultados.setAdapter(adaptadorResultados);</span>
+
+<span class="nv">        //al escribir se buscan otros ingredientes, lo marcado se conserva</span>
+<span class="nv">        EditText txtBuscarIngrediente = findViewById(R.id.txtBuscarIngrediente);</span>
+<span class="nv">        txtBuscarIngrediente.addTextChangedListener(new TextWatcher() {</span>
+<span class="nv">            @Override</span>
+<span class="nv">            public void beforeTextChanged(CharSequence s, int start, int count, int after) {</span>
+<span class="nv">            }</span>
+
+<span class="nv">            @Override</span>
+<span class="nv">            public void onTextChanged(CharSequence s, int start, int before, int count) {</span>
+<span class="nv">                adaptadorIngredientes.actualizarIngredientes(</span>
+<span class="nv">                        queCocinoDAO.buscarIngredientes(s.toString()));</span>
+<span class="nv">            }</span>
+
+<span class="nv">            @Override</span>
+<span class="nv">            public void afterTextChanged(Editable s) {</span>
+<span class="nv">            }</span>
+<span class="nv">        });</span>
+
+<span class="nv">        Button btnBuscarRecetas = findViewById(R.id.btnBuscarRecetas);</span>
+<span class="nv">        btnBuscarRecetas.setOnClickListener(v -&gt; buscarRecetasQc());</span>
+<span class="nv">    }</span>
+
+<span class="nv">    private void buscarRecetasQc() {</span>
+<span class="nv">        ArrayList&lt;RecetaCoincidencia&gt; resultados =</span>
+<span class="nv">                queCocinoDAO.buscarRecetas(adaptadorIngredientes.getIdsMarcados());</span>
+<span class="nv">        adaptadorResultados.actualizarRecetas(resultados);</span>
+<span class="nv">        lblCantidadResultados.setText(getString(R.string.qc_cantidad, resultados.size()));</span>
+
+<span class="nv">        if (resultados.isEmpty()) {</span>
+<span class="nv">            lblSinResultadosQc.setVisibility(View.VISIBLE);</span>
+<span class="nv">        } else {</span>
+<span class="nv">            lblSinResultadosQc.setVisibility(View.GONE);</span>
+<span class="nv">        }</span>
+<span class="nv">    }</span>
+<span class="nv">    public void cambiarFavoritaQc(RecetaCoincidencia receta) {</span>
+<span class="nv">        receta.cambiarFavorita();</span>
+<span class="nv">        recetaDAO.cambiarFavorita(receta.getIdReceta(), receta.getEsFavorita());</span>
+<span class="nv">        adaptadorResultados.notifyDataSetChanged();</span>
+<span class="nv">        actualizarListas();</span>
+<span class="nv">    }</span>
+
+
 
 <span class="nv">    private void cargarRecetasFavoritas() {</span>
         List&lt;RecetaConPais&gt; favoritas;
@@ -1536,7 +1631,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // corazon de la lista de Recetas (marca o desmarca)
+<span class="nv">    //corazon de la lista de Recetas (marca o desmarca)</span>
     public void cambiarFavorita(Receta receta) {
         receta.cambiarFavorita();
         recetaDAO.cambiarFavorita(receta.getId(), receta.getEsFavorita());
@@ -1561,6 +1656,11 @@ public class MainActivity extends AppCompatActivity {
             filtrarPorTexto(texto);
         }
 <span class="nv">        cargarRecetasFavoritas();</span>
+
+<span class="nv">        //Que cocino: vuelve a buscar con lo que ya estaba marcado</span>
+<span class="nv">        if (!adaptadorIngredientes.getIdsMarcados().isEmpty()) {</span>
+<span class="nv">            buscarRecetasQc();</span>
+<span class="nv">        }</span>
     }
 
 <span class="nv">    // buscador y orden de Favoritos (igual que en la pantalla de Liz)</span>
@@ -1585,8 +1685,6 @@ public class MainActivity extends AppCompatActivity {
 <span class="nv">        cgOrdenFavoritos.setOnCheckedStateChangeListener((grupo, idsMarcados) -&gt; cargarRecetasFavoritas());</span>
     }
 
-    // ===== barra de abajo (como en el proyecto de Favoritos + pestaña Recetas) =====
-
     private void configurarNavegacion() {
         layRecetas = findViewById(R.id.layRecetas);
         layoutFavoritos = findViewById(R.id.layoutFavoritos);
@@ -1604,7 +1702,7 @@ public class MainActivity extends AppCompatActivity {
             } else if (itemId == R.id.nav_favoritos) {
                 verFavoritos();
             } else {
-                verVacio();
+<span class="nv">                verQueCocino();</span>
             }
             return true;
         });
@@ -1618,11 +1716,14 @@ public class MainActivity extends AppCompatActivity {
 <tr><td><code>configurarBuscador / filtrarPorTexto</code></td><td>TextWatcher: en cada letra (<code>onTextChanged</code>) busca con el DAO.</td></tr>
 <tr><td><code>configurarFiltros / aplicarFiltro / ordenarPorCalorias</code></td><td>Según el chip marcado llama al método del DAO; Calorías ordena en Java con <code>sort</code> y una lambda.</td></tr>
 <tr><td><code>abrirDetalle(idReceta)</code></td><td>Público porque lo llaman los dos adapters al tocar una tarjeta.</td></tr>
-<tr><td><code>verRecetas / verFavoritos / verVacio</code></td><td>Muestran un panel y esconden los otros.</td></tr>
+<tr><td><code>verRecetas / verFavoritos / verQueCocino</code></td><td>Muestran un panel y esconden los otros (cada uno ahora también esconde <code>layQueCocino</code>).</td></tr>
+<tr><td><code>configurarQueCocino</code> <span class="nuevo">NUEVO</span></td><td>Busca los componentes del panel, pone los ingredientes en <b>dos columnas</b> (<code>GridLayoutManager(this, 2)</code>) con los 12 más usados (<code>buscarIngredientes("")</code>), los resultados uno debajo del otro (<code>LinearLayoutManager</code>), un TextWatcher en <code>txtBuscarIngrediente</code> y el clic de <code>btnBuscarRecetas</code>.</td></tr>
+<tr><td><code>buscarRecetasQc</code> <span class="nuevo">NUEVO</span></td><td>Pide al adapter los ids marcados, busca con <code>QueCocinoDAO.buscarRecetas</code>, pone "(N recetas)" y muestra <code>lblSinResultadosQc</code> si no hay ninguna.</td></tr>
+<tr><td><code>cambiarFavoritaQc</code> <span class="nuevo">NUEVO</span></td><td>El corazón de una tarjeta de resultados: cambia el objeto, lo guarda con <code>recetaDAO.cambiarFavorita</code> y recarga las listas.</td></tr>
 <tr><td><code>cargarRecetasFavoritas</code> <span class="nuevo">NUEVO</span></td><td>Si hay texto en el buscador usa <code>buscarFavoritas</code>; si no, mira el chip: A-Z → <code>getFavoritasAlfabeto</code>, Recientes → <code>getFavoritasConPais</code>. Cambia el mensaje si la búsqueda no encontró nada.</td></tr>
 <tr><td><code>configurarBuscadorFavoritos</code> <span class="nuevo">NUEVO</span></td><td>TextWatcher del buscador y <code>setOnCheckedStateChangeListener</code> de los chips; los dos solo llaman a <code>cargarRecetasFavoritas()</code>.</td></tr>
-<tr><td><code>cambiarFavorita / quitarFavorita / actualizarListas</code></td><td>Los corazones de las tarjetas guardan con el DAO y recargan las dos listas.</td></tr>
-<tr><td><code>configurarNavegacion</code></td><td>Busca los paneles y, según el ítem tocado en la barra, llama a <code>verRecetas</code>, <code>verFavoritos</code> o <code>verVacio</code>.</td></tr></table></div>
+<tr><td><code>cambiarFavorita / quitarFavorita / actualizarListas</code></td><td>Los corazones de las tarjetas guardan con el DAO y recargan las dos listas. <span class="nuevo">NUEVO</span> <code>actualizarListas</code> también vuelve a buscar en ¿Qué cocino? si hay ingredientes marcados, así los resultados no se quedan viejos al volver del detalle o de crear una receta (se llama en <code>onResume</code>).</td></tr>
+<tr><td><code>configurarNavegacion</code></td><td>Busca los paneles y, según el ítem tocado en la barra, llama a <code>verRecetas</code>, <code>verFavoritos</code> o <code>verQueCocino</code>.</td></tr></table></div>
 <h3>5.3 RecetaDAO.java (Liz)</h3>
 <p>Es el acceso a datos de la lista de Recetas. Todas las consultas usan <code>SELECT r.*, p.GEN_PaisDeOrigen ...</code>, pasan por <code>buscarRecetas</code> y cada fila se convierte en <code>Receta</code> con <code>crearReceta(cursor)</code>, que busca las columnas por nombre con <code>getColumnIndexOrThrow</code>.</p>
 <div class="caja-nuevo"><b>Lo nuevo en RecetaDAO</b><ul><li><code>crearReceta</code> llena la foto: <code>convertirImagen(cursor.getBlob(... "REC_Img"))</code> y <code>cursor.getString(... "REC_ImgRecurso")</code>. Como el SELECT es <code>r.*</code>, las columnas nuevas ya venían; solo faltaba leerlas.</li><li>Método nuevo <code>convertirImagen(byte[])</code> (igual a <code>convertirABitmap</code> de BaseDatos, escrito al estilo de Liz).</li><li><code>cambiarFavorita</code> guarda <code>REC_FechaFavorita</code>.</li></ul></div>
@@ -1962,6 +2063,7 @@ public class RecetaAdapter extends RecyclerView.Adapter&lt;RecetaAdapter.RecetaV
                 android:id="@+id/lblNombre"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+<span class="nv">                android:textColor="@color/texto"</span>
                 android:textSize="18sp"
                 android:textStyle="bold"
                 tools:text="Locro de papa" /&gt;
@@ -2235,7 +2337,7 @@ public class RecetaAdapter extends RecyclerView.Adapter&lt;RecetaAdapter.ViewHol
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
             android:text="Nombre de la Receta"
-            android:textColor="#333333"
+<span class="nv">            android:textColor="@color/texto"</span>
             android:textSize="18sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toStartOf="@+id/ivFavorito"
@@ -2248,7 +2350,7 @@ public class RecetaAdapter extends RecyclerView.Adapter&lt;RecetaAdapter.ViewHol
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:text="País · 0 kcal/porción"
-            android:textColor="#888888"
+<span class="nv">            android:textColor="@color/gris_texto"</span>
             android:textSize="14sp"
             app:layout_constraintEnd_toEndOf="@id/tvNombreReceta"
             app:layout_constraintStart_toStartOf="@id/tvNombreReceta"
@@ -2259,11 +2361,11 @@ public class RecetaAdapter extends RecyclerView.Adapter&lt;RecetaAdapter.ViewHol
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:background="@drawable/bg_badge"
+<span class="nv">            android:background="@color/verde_claro_liz"</span>
             android:paddingHorizontal="8dp"
             android:paddingVertical="2dp"
             android:text="Precargada"
-            android:textColor="#00897B"
+<span class="nv">            android:textColor="@color/verde_principal"</span>
             android:textSize="12sp"
             app:layout_constraintStart_toStartOf="@id/tvNombreReceta"
             app:layout_constraintTop_toBottomOf="@id/tvInfoReceta" /&gt;
@@ -2275,7 +2377,7 @@ public class RecetaAdapter extends RecyclerView.Adapter&lt;RecetaAdapter.ViewHol
             android:src="@drawable/ic_heart_filled"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:tint="#00897B" /&gt;
+<span class="nv">            app:tint="@color/verde_principal" /&gt;</span>
 
     &lt;/androidx.constraintlayout.widget.ConstraintLayout&gt;
 
@@ -4172,7 +4274,700 @@ public class GraficoPastel extends View {
     }
 }</code></pre>
 
-<h2 id="pr-9">9. Recursos (res) nuevos</h2>
+<h2 id="pr-9">9. Pantalla ¿Qué cocino? (paquete quecocino)</h2>
+
+<p>La tercera pestaña. La idea: <b>marcas los ingredientes que tienes en casa</b>, tocas <b>Buscar recetas</b> y la app te dice qué recetas puedes hacer, empezando por las que más ingredientes tuyos usan. La interfaz y el paquete <code>quecocino</code> son de <b>Liz</b>; se conecta en <code>MainActivity</code> (sección 5).</p>
+<div class="caja-nuevo"><b>Todo esto es NUEVO</b><ul>
+<li><b>5 clases</b> en <code>quecocino</code>: <code>QueCocinoDAO</code> (las consultas), <code>OpcionIngrediente</code> y <code>RecetaCoincidencia</code> (los datos que devuelve), <code>IngredienteAdapter</code> y <code>ResultadoAdapter</code> (las dos listas).</li>
+<li><b>3 layouts</b>: <code>panel_que_cocino.xml</code> (el panel), <code>item_opcion_ingrediente.xml</code> (cada casilla) e <code>item_receta_cocino.xml</code> (cada resultado).</li>
+<li><b>Recursos</b>: <code>bg_tarjeta</code>, <code>bg_ingrediente</code>, <code>ic_ingredientes_cabecera</code> y los textos <code>qc_*</code> de strings.xml.</li>
+<li><b>Correcciones</b> (líneas en amarillo): los marcados suben al frente (<code>IngredienteAdapter</code>), la foto del usuario en los resultados (<code>QueCocinoDAO</code>, <code>RecetaCoincidencia</code>, <code>ResultadoAdapter</code>) y volver a buscar al regresar (<code>MainActivity.actualizarListas</code>).</li></ul></div>
+<h3>9.1 Cómo funciona, paso a paso</h3>
+<ol>
+<li>Al abrir la app, <code>configurarQueCocino()</code> llama a <code>queCocinoDAO.buscarIngredientes("")</code>: los <b>12 ingredientes más usados</b> en las recetas. Se muestran en dos columnas.</li>
+<li>Si escribes en <b>Buscar ingrediente...</b>, en cada letra se vuelve a consultar con ese texto (<code>LIKE %texto%</code>). Lo que ya marcaste <b>no se pierde</b> y sigue arriba.</li>
+<li>Al marcar una casilla, el adapter guarda su id en <code>idsMarcados</code> y el ingrediente en <code>marcados</code>, y lo sube al frente.</li>
+<li><b>Buscar recetas</b> → <code>buscarRecetasQc()</code> → <code>queCocinoDAO.buscarRecetas(ids)</code> → lista de <code>RecetaCoincidencia</code> → <code>ResultadoAdapter</code>.</li>
+<li>Cada resultado dice <b>"✓ 3 de 5 ingredientes"</b>: 3 de los tuyos sobre los 5 que lleva la receta. Tocar la tarjeta abre el Detalle; tocar el corazón la marca como favorita.</li></ol>
+<h3>9.2 panel_que_cocino.xml</h3>
+<p class="arch">Archivo <code>app/src/main/res/layout/panel_que_cocino.xml</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;!-- Panel Que cocino (interfaz de Liz) --&gt;
+&lt;LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:orientation="vertical"&gt;
+
+    &lt;!-- cabecera verde --&gt;
+    &lt;FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/verde_principal"
+        android:padding="20dp"&gt;
+
+        &lt;LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="110dp"
+            android:orientation="vertical"&gt;
+
+            &lt;TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_que_cocino"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                android:textStyle="bold" /&gt;
+
+            &lt;TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/qc_subtitulo"
+                android:textColor="#E6F5F2"
+                android:textSize="14sp" /&gt;
+        &lt;/LinearLayout&gt;
+
+        &lt;ImageView
+            android:layout_width="110dp"
+            android:layout_height="64dp"
+            android:layout_gravity="end|center_vertical"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_ingredientes_cabecera" /&gt;
+    &lt;/FrameLayout&gt;
+
+    &lt;!-- todo lo de abajo se desplaza junto --&gt;
+    &lt;androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"&gt;
+
+        &lt;LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"&gt;
+
+            &lt;!-- tarjeta de ingredientes --&gt;
+            &lt;LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_tarjeta"
+                android:orientation="vertical"
+                android:padding="16dp"&gt;
+
+                &lt;TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/qc_marca_ingredientes"
+                    android:textColor="@color/texto"
+                    android:textSize="17sp"
+                    android:textStyle="bold" /&gt;
+
+                &lt;EditText
+                    android:id="@+id/txtBuscarIngrediente"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_opcion"
+                    android:hint="@string/qc_hint_buscar"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:textSize="15sp" /&gt;
+
+                &lt;androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvIngredientes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:nestedScrollingEnabled="false" /&gt;
+            &lt;/LinearLayout&gt;
+
+            &lt;Button
+                android:id="@+id/btnBuscarRecetas"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/qc_boton_buscar"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/verde_principal"
+                app:cornerRadius="28dp" /&gt;
+
+            &lt;!-- titulo de resultados --&gt;
+            &lt;LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal"&gt;
+
+                &lt;TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/qc_resultados"
+                    android:textColor="@color/texto"
+                    android:textSize="18sp"
+                    android:textStyle="bold" /&gt;
+
+                &lt;TextView
+                    android:id="@+id/lblCantidadResultados"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:textColor="@color/gris_texto"
+                    android:textSize="16sp" /&gt;
+            &lt;/LinearLayout&gt;
+
+            &lt;TextView
+                android:id="@+id/lblSinResultadosQc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:text="@string/qc_vacio"
+                android:textColor="@color/gris_texto" /&gt;
+
+            &lt;androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvResultados"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:nestedScrollingEnabled="false" /&gt;
+        &lt;/LinearLayout&gt;
+    &lt;/androidx.core.widget.NestedScrollView&gt;
+&lt;/LinearLayout&gt;</code></pre>
+<div class="tbl"><table><tr><th>Componente (id)</th><th>Tipo</th><th>Qué hace</th><th>Quién lo usa</th></tr>
+<tr><td>cabecera</td><td>FrameLayout verde</td><td>Título <code>label_que_cocino</code>, subtítulo <code>qc_subtitulo</code> y el dibujo <code>ic_ingredientes_cabecera</code> a la derecha (<code>layout_gravity="end|center_vertical"</code>). Igual a los encabezados de Recetas y Favoritos.</td><td>Solo diseño</td></tr>
+<tr><td>NestedScrollView</td><td>Scroll</td><td>Todo lo de abajo de la cabecera se desplaza junto: tarjeta, botón y resultados. Tiene <code>layout_weight="1"</code> para ocupar el espacio que queda.</td><td>—</td></tr>
+<tr><td>tarjeta</td><td>LinearLayout</td><td>Fondo blanco con borde y esquinas de 20dp (<code>bg_tarjeta</code>).</td><td>Solo diseño</td></tr>
+<tr><td><code>txtBuscarIngrediente</code></td><td>EditText</td><td>Busca ingredientes por nombre</td><td>TextWatcher en <code>configurarQueCocino</code></td></tr>
+<tr><td><code>rvIngredientes</code></td><td>RecyclerView</td><td>Las casillas en 2 columnas. <code>nestedScrollingEnabled="false"</code> para que no tenga scroll propio dentro del NestedScrollView.</td><td><code>IngredienteAdapter</code></td></tr>
+<tr><td><code>btnBuscarRecetas</code></td><td>Button</td><td>Verde, redondo (<code>cornerRadius="28dp"</code>)</td><td><code>buscarRecetasQc()</code></td></tr>
+<tr><td><code>lblCantidadResultados</code></td><td>TextView</td><td>"(5 recetas)" junto a "Resultados"</td><td><code>getString(R.string.qc_cantidad, n)</code></td></tr>
+<tr><td><code>lblSinResultadosQc</code></td><td>TextView</td><td>"Marca al menos un ingrediente y toca Buscar recetas". Se esconde cuando hay resultados.</td><td><code>buscarRecetasQc()</code></td></tr>
+<tr><td><code>rvResultados</code></td><td>RecyclerView</td><td>Las tarjetas de resultados</td><td><code>ResultadoAdapter</code></td></tr></table></div>
+<h3>9.3 QueCocinoDAO.java</h3>
+<p>Las dos consultas de la pantalla. Recibe la misma <code>BaseDatos</code> que los otros DAO (se crea en <code>abrirBaseDatos()</code>).</p>
+<ul>
+<li><b><code>SIN_BASICOS</code></b>: un pedazo de WHERE que se pega en las dos consultas. Quita lo que "se supone que hay en toda cocina": ingredientes de tipo <code>Especia</code> o <code>Grasa</code>, y Sal, Agua y Hielo. Así no te pregunta si tienes sal, y tampoco cuentan en el total de la receta.</li>
+<li><b><code>buscarIngredientes(texto)</code></b>: une INGREDIENTES con INGREDIENTES_X_RECETAS, cuenta en cuántas recetas aparece cada uno (<code>COUNT(x.REC_Id) AS usos</code>), filtra por nombre con <code>LIKE ?</code>, ordena por <code>usos DESC</code> y deja <code>LIMIT 12</code>.</li>
+<li><b><code>buscarRecetas(idsMarcados)</code></b>:
+<ul><li>Si no hay nada marcado devuelve la lista vacía sin consultar.</li>
+<li>Arma tantos <code>?</code> como ingredientes marcados (<code>"?, ?, ?"</code>) y los ids van en <code>parametros</code>.</li>
+<li><code>SUM(CASE WHEN x.ING_Id IN (?, ?) THEN 1 ELSE 0 END) AS coincidencias</code>: por cada ingrediente de la receta suma 1 si es uno de los marcados.</li>
+<li><code>COUNT(x.ING_Id) AS total</code>: cuántos ingredientes (no básicos) lleva la receta.</li>
+<li><code>GROUP BY r.REC_Id</code> junta los ingredientes de cada receta y <code>HAVING coincidencias &gt; 0</code> deja solo las que usan al menos uno tuyo (<code>HAVING</code> es el WHERE de después de agrupar).</li>
+<li><code>ORDER BY coincidencias DESC, total ASC, r.REC_Nombre</code>: primero las que más ingredientes tuyos usan; si empatan, las que necesitan menos ingredientes.</li></ul></li></ul>
+<div class="caja-nuevo"><b>Corrección: foto del usuario</b> Antes el SELECT solo traía <code>REC_ImgRecurso</code>, así que una receta creada con foto de la cámara salía con <code>ic_sin_foto</code>. Ahora también trae <code>r.REC_Img</code> (columna 8) y, si el BLOB no es null, lo convierte en Bitmap con <code>BitmapFactory.decodeByteArray</code>, igual que <code>RecetaCRUD</code>.</div>
+<p class="arch">Archivo <code>app/src/main/java/com/example/recetario/quecocino/QueCocinoDAO.java</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-java">package com.example.recetario.quecocino;
+
+import android.database.Cursor;
+<span class="nv">import android.graphics.Bitmap;</span>
+<span class="nv">import android.graphics.BitmapFactory;</span>
+import android.database.sqlite.SQLiteDatabase;
+
+import com.example.recetario.datos.BaseDatos;
+
+import java.util.ArrayList;
+
+public class QueCocinoDAO {
+
+    //lo que se supone que hay en toda cocina
+    private static final String SIN_BASICOS =
+            "i.ING_Tipo NOT IN ('Especia', 'Grasa') AND i.ING_Nombre NOT IN ('Sal', 'Agua', 'Hielo')";
+
+    private BaseDatos baseDatos;
+
+    public QueCocinoDAO(BaseDatos baseDatos) {
+        this.baseDatos = baseDatos;
+    }
+
+    //12 ingredientes mas usados
+    public ArrayList&lt;OpcionIngrediente&gt; buscarIngredientes(String texto) {
+        ArrayList&lt;OpcionIngrediente&gt; ingredientes = new ArrayList&lt;&gt;();
+        String sql = "SELECT i.ING_Id, i.ING_Nombre, COUNT(x.REC_Id) AS usos "
+                + "FROM INGREDIENTES i JOIN INGREDIENTES_X_RECETAS x ON i.ING_Id = x.ING_Id "
+                + "WHERE i.ING_Nombre LIKE ? AND " + SIN_BASICOS + " "
+                + "GROUP BY i.ING_Id, i.ING_Nombre "
+                + "ORDER BY usos DESC, i.ING_Nombre "
+                + "LIMIT 12";
+
+        SQLiteDatabase db = baseDatos.getReadableDatabase();
+        Cursor cursor = db.rawQuery(sql, new String[]{"%" + texto + "%"});
+        while (cursor.moveToNext()) {
+            ingredientes.add(new OpcionIngrediente(cursor.getInt(0),cursor.getString(1)));
+        }
+        cursor.close();
+        return ingredientes;
+    }
+
+    //recetas que usan al menos uno de los ingredintes marcados
+    public ArrayList&lt;RecetaCoincidencia&gt; buscarRecetas(ArrayList&lt;Integer&gt; idsMarcados) {
+        ArrayList&lt;RecetaCoincidencia&gt; recetas = new ArrayList&lt;&gt;();
+        if(idsMarcados.isEmpty()) {
+            return recetas;
+        }
+
+        //arma "?" segun cuantos ingredientes se marcaron
+        String signos = "";
+        String[] parametros = new String[idsMarcados.size()];
+        for(int i = 0; i &lt; idsMarcados.size(); i++) {
+                if(i &gt;0) {
+                    signos += ", ";
+                }
+                signos += "?";
+                parametros[i] = String.valueOf(idsMarcados.get(i));
+        }
+
+        String sql = "SELECT r.REC_Id, r.REC_Nombre, r.REC_TiempoEstimado, r.REC_Dificultad, "
+                + "r.REC_ImgRecurso, r.REC_EsFavorita, "
+                + "SUM(CASE WHEN x.ING_Id IN (" + signos + ") THEN 1 ELSE 0 END) AS coincidencias, "
+<span class="nv">                + "COUNT(x.ING_Id) AS total, r.REC_Img "</span>
+                + "FROM RECETAS r "
+                + "JOIN INGREDIENTES_X_RECETAS x ON r.REC_Id = x.REC_Id "
+                + "JOIN INGREDIENTES i ON x.ING_Id = i.ING_Id "
+                + "WHERE " + SIN_BASICOS + " "
+                + "GROUP BY r.REC_Id "
+                + "HAVING coincidencias &gt; 0 "
+                + "ORDER BY  coincidencias DESC, total ASC, r.REC_Nombre";
+
+        SQLiteDatabase db = baseDatos.getReadableDatabase();
+        Cursor cursor = db.rawQuery(sql, parametros);
+        while(cursor.moveToNext()) {
+<span class="nv">            //foto tomada por el usuario (si no tiene queda null)</span>
+<span class="nv">            byte[] bytes = cursor.getBlob(8);</span>
+<span class="nv">            Bitmap imagen = null;</span>
+<span class="nv">            if(bytes != null) {</span>
+<span class="nv">                imagen = BitmapFactory.decodeByteArray(bytes, 0, bytes.length);</span>
+<span class="nv">            }</span>
+            recetas.add(new RecetaCoincidencia(
+                    cursor.getInt(0),
+                    cursor.getString(1),
+                    cursor.getInt(2),
+                    cursor.getString(3),
+                    cursor.getString(4),
+<span class="nv">                    imagen,</span>
+                    cursor.getInt(5) == 1,
+                    cursor.getInt(6),
+                    cursor.getInt(7)));
+        }
+        cursor.close();
+        return recetas;
+    }
+}</code></pre>
+<h3>9.4 OpcionIngrediente.java y RecetaCoincidencia.java</h3>
+<p>Clases simples de datos (atributos privados, constructor y gets), como las de <code>modelo</code> pero solo con lo que esta pantalla necesita.</p>
+<ul><li><code>OpcionIngrediente</code>: <code>idIngrediente</code> y <code>nombre</code> → cada casilla.</li>
+<li><code>RecetaCoincidencia</code>: lo de la tarjeta (id, nombre, tiempo, dificultad, fotos, favorita) más <code>coincidencias</code> y <code>totalIngredientes</code>. <code>cambiarFavorita()</code> invierte el corazón. <span class="nuevo">NUEVO</span> atributo <code>imagen</code> (Bitmap) con <code>getImagen()</code>.</li></ul>
+<p class="arch">Archivo <code>app/src/main/java/com/example/recetario/quecocino/OpcionIngrediente.java</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-java">package com.example.recetario.quecocino;
+
+public class OpcionIngrediente {
+    private int idIngrediente;
+    private String nombre;
+
+    public OpcionIngrediente(int idIngrediente, String nombre) {
+        this.idIngrediente = idIngrediente;
+        this.nombre = nombre;
+    }
+
+    public int getIdIngrediente() {
+        return idIngrediente;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+}</code></pre>
+<p class="arch">Archivo <code>app/src/main/java/com/example/recetario/quecocino/RecetaCoincidencia.java</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-java">package com.example.recetario.quecocino;
+
+<span class="nv">import android.graphics.Bitmap;</span>
+
+public class RecetaCoincidencia {
+    private int idReceta;
+    private String nombre;
+    private int tiempoEstimado;
+    private String dificultad;
+    private String imgRecurso;
+<span class="nv">    private Bitmap imagen;</span>
+    private boolean esFavorita;
+    private int coincidencias;
+    private int totalIngredientes;
+
+<span class="nv">    public RecetaCoincidencia(int idReceta, String nombre, int tiempoEstimado, String dificultad, String imgRecurso, Bitmap imagen, boolean esFavorita, int coincidencias, int totalIngredientes) {</span>
+        this.idReceta = idReceta;
+        this.nombre = nombre;
+        this.tiempoEstimado = tiempoEstimado;
+        this.dificultad = dificultad;
+        this.imgRecurso = imgRecurso;
+<span class="nv">        this.imagen = imagen;</span>
+        this.esFavorita = esFavorita;
+        this.coincidencias = coincidencias;
+        this.totalIngredientes = totalIngredientes;
+    }
+
+    public int getIdReceta() {
+        return idReceta;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public int getTiempoEstimado() {
+        return tiempoEstimado;
+    }
+
+    public String getDificultad() {
+        return dificultad;
+    }
+
+    public String getImgRecurso() {
+        return imgRecurso;
+    }
+
+<span class="nv">    public Bitmap getImagen() {</span>
+<span class="nv">        return imagen;</span>
+<span class="nv">    }</span>
+
+    public boolean getEsFavorita() {
+        return esFavorita;
+    }
+
+    public int getCoincidencias() {
+        return coincidencias;
+    }
+
+    public int getTotalIngredientes() {
+        return totalIngredientes;
+    }
+
+    public void cambiarFavorita() {
+        esFavorita = !esFavorita;
+    }
+}</code></pre>
+<h3>9.5 IngredienteAdapter.java e item_opcion_ingrediente.xml</h3>
+<p>Cada fila es un <code>CheckBox</code> con el nombre del ingrediente. El adapter guarda qué está marcado <b>por id</b> en un <code>HashSet&lt;Integer&gt;</code> (no deja repetidos y <code>contains</code> es rápido), porque el RecyclerView <b>recicla</b> las filas: si se guardara en el CheckBox, al desplazarse o buscar otra cosa la marca aparecería en otro ingrediente.</p>
+<ul><li>En <code>onBindViewHolder</code> primero se quita el listener (<code>setOnCheckedChangeListener(null)</code>), después se pone el texto y el estado, y al final se vuelve a poner el listener. Si no, al hacer <code>setChecked</code> se dispararía el listener viejo y marcaría el ingrediente equivocado.</li>
+<li><code>getIdsMarcados()</code> devuelve una copia en <code>ArrayList</code> para el DAO.</li></ul>
+<div class="caja-nuevo"><b>Corrección: los marcados van al frente</b> Antes, si marcabas "Ajo" y después buscabas "pollo", el Ajo desaparecía de la vista (seguía marcado pero no lo veías ni podías desmarcarlo). Ahora:
+<ul><li><code>marcados</code>: lista con los ingredientes marcados, en el orden en que se marcaron.</li>
+<li><code>buscados</code>: lo último que devolvió el DAO.</li>
+<li><code>ordenarMarcadosPrimero()</code>: arma la lista con los marcados primero y después los buscados que no están marcados (para no repetirlos). Se llama al marcar, al desmarcar y en <code>actualizarIngredientes</code>.</li>
+<li>Al desmarcar se busca por id con un <code>for</code> y se quita de <code>marcados</code> (se compara el id porque cada consulta crea objetos nuevos). El ingrediente vuelve a su lugar, o desaparece si no está en la búsqueda actual.</li></ul></div>
+<p class="arch">Archivo <code>app/src/main/java/com/example/recetario/quecocino/IngredienteAdapter.java</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-java">package com.example.recetario.quecocino;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.CheckBox;
+
+import androidx.annotation.NonNull;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.recetario.R;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+
+public class IngredienteAdapter extends RecyclerView.Adapter&lt;IngredienteAdapter.IngredienteViewHolder&gt; {
+    private ArrayList&lt;OpcionIngrediente&gt; ingredientes;
+
+    private HashSet&lt;Integer&gt; idsMarcados = new HashSet&lt;&gt;();
+
+<span class="nv">    //los marcados (en el orden que se marcaron) y lo ultimo que se busco</span>
+<span class="nv">    private ArrayList&lt;OpcionIngrediente&gt; marcados = new ArrayList&lt;&gt;();</span>
+<span class="nv">    private ArrayList&lt;OpcionIngrediente&gt; buscados;</span>
+
+    public IngredienteAdapter(ArrayList&lt;OpcionIngrediente&gt; ingredientes) {
+        this.ingredientes = ingredientes;
+<span class="nv">        this.buscados = ingredientes;</span>
+
+    }
+
+    @NonNull
+    @Override
+
+    public IngredienteViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View vista = LayoutInflater.from(parent.getContext())
+                .inflate(R.layout.item_opcion_ingrediente, parent, false);
+        return new IngredienteViewHolder(vista);
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull IngredienteViewHolder holder, int position) {
+        OpcionIngrediente ingrediente = ingredientes.get(position);
+        int idIngrediente = ingrediente.getIdIngrediente();
+
+        holder.chkIngrediente.setOnCheckedChangeListener(null);
+        holder.chkIngrediente.setText(ingrediente.getNombre());
+        holder.chkIngrediente.setChecked(idsMarcados.contains(idIngrediente));
+
+        holder.chkIngrediente.setOnCheckedChangeListener((boton, marcado) -&gt; {
+            if (marcado) {
+                idsMarcados.add(idIngrediente);
+<span class="nv">                marcados.add(ingrediente);</span>
+            } else {
+                idsMarcados.remove(idIngrediente);
+<span class="nv">                for (int i = 0; i &lt; marcados.size(); i++) {</span>
+<span class="nv">                    if (marcados.get(i).getIdIngrediente() == idIngrediente) {</span>
+<span class="nv">                        marcados.remove(i);</span>
+<span class="nv">                        break;</span>
+                    }
+<span class="nv">                }</span>
+<span class="nv">            }</span>
+<span class="nv">            ordenarMarcadosPrimero();</span>
+        });
+    }
+
+    @Override
+    public int getItemCount() {
+        return ingredientes.size();
+    }
+
+    public void actualizarIngredientes(ArrayList&lt;OpcionIngrediente&gt; nuevosIngredientes) {
+<span class="nv">        buscados = nuevosIngredientes;</span>
+<span class="nv">        ordenarMarcadosPrimero();</span>
+<span class="nv">    }</span>
+
+<span class="nv">    //los marcados van al frente para verlos y poder desmarcarlos facil</span>
+<span class="nv">    private void ordenarMarcadosPrimero() {</span>
+<span class="nv">        ingredientes = new ArrayList&lt;&gt;(marcados);</span>
+<span class="nv">        for (OpcionIngrediente ingrediente : buscados) {</span>
+<span class="nv">            if (!idsMarcados.contains(ingrediente.getIdIngrediente())) {</span>
+<span class="nv">                ingredientes.add(ingrediente);</span>
+<span class="nv">            }</span>
+<span class="nv">        }</span>
+        notifyDataSetChanged();
+    }
+
+    public ArrayList&lt;Integer&gt; getIdsMarcados() {
+        return new ArrayList&lt;&gt;(idsMarcados);
+    }
+
+    public static class IngredienteViewHolder extends RecyclerView.ViewHolder {
+        CheckBox chkIngrediente;
+
+        public IngredienteViewHolder(@NonNull View vista) {
+            super(vista);
+            chkIngrediente = vista.findViewById(R.id.chkIngrediente);
+        }
+    }
+}</code></pre>
+<p class="arch">Archivo <code>app/src/main/res/layout/item_opcion_ingrediente.xml</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+
+&lt;CheckBox xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/chkIngrediente"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_ingrediente"
+    android:paddingStart="8dp"
+    android:textColor="@color/texto"
+    android:textSize="15sp"
+    app:buttonTint="@color/verde_principal"
+    tools:text="Papa" /&gt;</code></pre>
+<p>El fondo <code>bg_ingrediente</code> es un <code>&lt;selector&gt;</code>: elige la forma según el estado. Con <code>state_checked="true"</code> es verde clarito con borde verde; si no, blanco con borde gris. Por eso la casilla cambia de color sola, sin código.</p>
+<p class="arch">Archivo <code>app/src/main/res/drawable/bg_ingrediente.xml</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+&lt;!-- Fondo de cada ingrediente: cambia solo cuando se marca (Que cocino) --&gt;
+&lt;selector xmlns:android="http://schemas.android.com/apk/res/android"&gt;
+
+    &lt;!-- marcado: verde clarito con borde verde --&gt;
+    &lt;item android:state_checked="true"&gt;
+        &lt;shape android:shape="rectangle"&gt;
+            &lt;solid android:color="@color/verde_claro_liz" /&gt;
+            &lt;stroke android:width="1.5dp" android:color="@color/verde_principal" /&gt;
+            &lt;corners android:radius="12dp" /&gt;
+        &lt;/shape&gt;
+    &lt;/item&gt;
+
+    &lt;!-- sin marcar: blanco con borde gris --&gt;
+    &lt;item&gt;
+        &lt;shape android:shape="rectangle"&gt;
+            &lt;solid android:color="@color/white" /&gt;
+            &lt;stroke android:width="1dp" android:color="@color/borde" /&gt;
+            &lt;corners android:radius="12dp" /&gt;
+        &lt;/shape&gt;
+    &lt;/item&gt;
+&lt;/selector&gt;</code></pre>
+<h3>9.6 ResultadoAdapter.java e item_receta_cocino.xml</h3>
+<p>Igual que los otros adapters: recibe la lista y la pantalla (<code>MainActivity pantalla</code>) para poder llamar a <code>pantalla.abrirDetalle(id)</code> y <code>pantalla.cambiarFavoritaQc(receta)</code>. Los textos salen de strings.xml con formato: <code>qc_coincidencia</code> = <code>"✓ %1$d de %2$d ingredientes"</code> (<code>%1$d</code> = primer número, <code>%2$d</code> = segundo) y <code>qc_tiempo_dificultad</code> = <code>"%1$d min · %2$s"</code> (<code>%s</code> = texto).</p>
+<div class="caja-nuevo"><b>Corrección</b> La foto sigue el mismo orden que en las otras listas: foto del usuario (<code>setImageBitmap</code>) → foto precargada (<code>getIdentifier</code>) → <code>ic_sin_foto</code>.</div>
+<p class="arch">Archivo <code>app/src/main/java/com/example/recetario/quecocino/ResultadoAdapter.java</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-java">package com.example.recetario.quecocino;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
+
+import androidx.annotation.NonNull;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.recetario.R;
+import com.example.recetario.inicio.MainActivity;
+
+import java.util.ArrayList;
+
+public class ResultadoAdapter extends RecyclerView.Adapter&lt;ResultadoAdapter.ResultadoViewHolder&gt; {
+    private ArrayList&lt;RecetaCoincidencia&gt; recetas;
+    private MainActivity pantalla;
+
+    public ResultadoAdapter(ArrayList&lt;RecetaCoincidencia&gt; recetas, MainActivity pantalla) {
+        this.recetas = recetas;
+        this.pantalla = pantalla;
+    }
+
+    @NonNull
+    @Override
+    public ResultadoViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View vista = LayoutInflater.from(parent.getContext())
+                .inflate(R.layout.item_receta_cocino, parent, false);
+        return new ResultadoViewHolder(vista);
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull ResultadoViewHolder holder, int position) {
+        RecetaCoincidencia receta = recetas.get(position);
+
+        holder.lblNombre.setText(receta.getNombre());
+        holder.lblCoincidencia.setText(pantalla.getString(R.string.qc_coincidencia,
+                receta.getCoincidencias(), receta.getTotalIngredientes()));
+        holder.lblTiempoDificultad.setText(pantalla.getString(R.string.qc_tiempo_dificultad,
+                receta.getTiempoEstimado(), receta.getDificultad()));
+
+<span class="nv">        if(receta.getImagen() != null) {</span>
+<span class="nv">            holder.imgReceta.setImageBitmap(receta.getImagen());</span>
+<span class="nv">        } else if(receta.getImgRecurso() !=null) {</span>
+            int idImagen = pantalla.getResources().getIdentifier(
+                    receta.getImgRecurso(), "drawable", pantalla.getPackageName());
+            holder.imgReceta.setImageResource(idImagen);
+        } else {
+            holder.imgReceta.setImageResource(R.drawable.ic_sin_foto);
+        }
+
+        if(receta.getEsFavorita()) {
+            holder.imgFavorito.setImageResource(R.drawable.ic_favorito);
+        } else {
+            holder.imgFavorito.setImageResource(R.drawable.ic_no_favorito);
+        }
+
+        holder.itemView.setOnClickListener(v -&gt; pantalla.abrirDetalle(receta.getIdReceta()));
+        holder.imgFavorito.setOnClickListener(v -&gt; pantalla.cambiarFavoritaQc(receta));
+    }
+
+    @Override
+    public int getItemCount() {
+        return recetas.size();
+    }
+
+    public void actualizarRecetas(ArrayList&lt;RecetaCoincidencia&gt; nuevasRecetas) {
+        recetas = nuevasRecetas;
+        notifyDataSetChanged();
+    }
+
+    public static class ResultadoViewHolder extends RecyclerView.ViewHolder {
+        ImageView imgReceta, imgFavorito;
+        TextView lblNombre, lblCoincidencia, lblTiempoDificultad;
+
+        public ResultadoViewHolder(@NonNull View vista) {
+            super(vista);
+            imgReceta = vista.findViewById(R.id.imgRecetaQc);
+            lblNombre = vista.findViewById(R.id.lblNombreQc);
+            lblCoincidencia = vista.findViewById(R.id.lblCoincidencia);
+            lblTiempoDificultad = vista.findViewById(R.id.lblTiempoDificultad);
+            imgFavorito = vista.findViewById(R.id.imgFavoritoQc);
+        }
+    }
+}</code></pre>
+<p class="arch">Archivo <code>app/src/main/res/layout/item_receta_cocino.xml</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+
+&lt;com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"&gt;
+
+    &lt;LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp"&gt;
+
+        &lt;ImageView
+            android:id="@+id/imgRecetaQc"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/rounded_image_placeholder"
+            android:contentDescription="Foto de la receta"
+            android:scaleType="centerCrop" /&gt;
+
+        &lt;LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical"&gt;
+
+            &lt;TextView
+                android:id="@+id/lblNombreQc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texto"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="Locro de papa" /&gt;
+
+            &lt;TextView
+                android:id="@+id/lblCoincidencia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:background="@color/verde_claro_liz"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:textColor="@color/verde_principal"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="✓ 4 de 4 ingredientes" /&gt;
+
+            &lt;TextView
+                android:id="@+id/lblTiempoDificultad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/gris_texto"
+                android:textSize="13sp"
+                tools:text="35 min · Fácil" /&gt;
+        &lt;/LinearLayout&gt;
+
+        &lt;ImageView
+            android:id="@+id/imgFavoritoQc"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="@string/desc_favorito"
+            android:src="@drawable/ic_no_favorito"
+            app:tint="@color/verde_principal" /&gt;
+    &lt;/LinearLayout&gt;
+&lt;/com.google.android.material.card.MaterialCardView&gt;</code></pre>
+<div class="tbl"><table><tr><th>Componente</th><th>Qué muestra</th><th>De dónde sale</th></tr>
+<tr><td><code>imgRecetaQc</code></td><td>Foto 72dp</td><td><code>getImagen()</code> / <code>getImgRecurso()</code> / <code>ic_sin_foto</code></td></tr>
+<tr><td><code>lblNombreQc</code></td><td>Nombre</td><td><code>getNombre()</code></td></tr>
+<tr><td><code>lblCoincidencia</code></td><td>"✓ 3 de 5 ingredientes" sobre verde claro</td><td><code>getCoincidencias()</code>, <code>getTotalIngredientes()</code></td></tr>
+<tr><td><code>lblTiempoDificultad</code></td><td>"35 min · Fácil"</td><td><code>getTiempoEstimado()</code>, <code>getDificultad()</code></td></tr>
+<tr><td><code>imgFavoritoQc</code></td><td>Corazón; al tocar cambia</td><td><code>getEsFavorita()</code> → <code>cambiarFavoritaQc</code></td></tr></table></div>
+
+<h2 id="pr-10">10. Recursos (res) nuevos</h2>
 
 <p>Todo lo que no es código Java ni layout. Se usa desde XML con <code>@drawable/nombre</code>, <code>@string/nombre</code>, <code>@color/nombre</code> y desde Java con <code>R.drawable.nombre</code>.</p>
 <h3>Dibujos vectoriales (res/drawable/ic_*.xml) <span class="nuevo">NUEVO</span></h3>
@@ -4183,21 +4978,27 @@ public class GraficoPastel extends View {
 <tr><td><code>ic_olla</code></td><td>Olla con vapor</td><td>Favoritos vacío (<code>drawableTop</code> de <code>tvHint</code>)</td></tr>
 <tr><td><code>ic_camara</code></td><td>Cámara</td><td>Tomar foto, Cambiar y el círculo del recuadro</td></tr>
 <tr><td><code>ic_galeria</code></td><td>Foto con montañas</td><td>Botón Galería</td></tr>
-<tr><td><code>ic_sin_foto</code></td><td>Plato vacío con cubiertos sobre verde claro</td><td>Cuando una receta no tiene foto (tarjetas y detalle)</td></tr></table></div>
+<tr><td><code>ic_sin_foto</code></td><td>Plato vacío con cubiertos sobre verde claro</td><td>Cuando una receta no tiene foto (tarjetas y detalle)</td></tr>
+<tr><td><code>ic_ingredientes_cabecera</code> <span class="nuevo">NUEVO</span></td><td>Ingredientes (Liz)</td><td>Encabezado de ¿Qué cocino?</td></tr>
+<tr><td><code>ic_libro_favoritos</code> <span class="nuevo">NUEVO</span></td><td>Libro de recetas (Liz)</td><td>Encabezado de Favoritos</td></tr></table></div>
 <h3>Fondos (res/drawable/bg_*.xml) <span class="nuevo">NUEVO</span></h3>
 <p>Son <code>&lt;shape&gt;</code>: rectángulos u óvalos con color (<code>solid</code>), borde (<code>stroke</code>) y esquinas (<code>corners</code>).</p>
 <div class="tbl"><table><tr><th>Archivo</th><th>Forma</th><th>Dónde</th></tr>
 <tr><td><code>bg_foto_vacia</code></td><td>Rectángulo crema, esquinas 18dp, borde <b>punteado</b> (<code>dashWidth</code>/<code>dashGap</code>)</td><td><code>layFoto</code></td></tr>
 <tr><td><code>bg_boton_verde</code></td><td>Botón verde lleno, esquinas 24dp</td><td>Tomar foto</td></tr>
 <tr><td><code>bg_circulo_verde</code></td><td>Óvalo verde claro</td><td>Detrás de la cámara del recuadro</td></tr>
-<tr><td><code>bg_circulo_blanco</code></td><td>Óvalo blanco casi opaco (<code>#EBFFFFFF</code>: EB = transparencia)</td><td>Botón volver sobre la foto</td></tr></table></div>
+<tr><td><code>bg_circulo_blanco</code></td><td>Óvalo blanco casi opaco (<code>#EBFFFFFF</code>: EB = transparencia)</td><td>Botón volver sobre la foto</td></tr>
+<tr><td><code>bg_tarjeta</code> <span class="nuevo">NUEVO</span></td><td>Blanco con borde gris, esquinas 20dp</td><td>Tarjeta de ingredientes de ¿Qué cocino?</td></tr>
+<tr><td><code>bg_ingrediente</code> <span class="nuevo">NUEVO</span></td><td><code>&lt;selector&gt;</code>: verde si está marcado, blanco si no</td><td>Cada casilla de ingrediente</td></tr></table></div>
+<h3>Colores (res/values/colors.xml) <span class="nuevo">NUEVO</span></h3>
+<p>Liz igualó la paleta de toda la app a la de su pantalla: <code>verde_principal</code> (#5B9A8B), <code>verde_claro_liz</code> (#E3F0EC) y <code>gris_texto</code> (#6B7280). Los layouts y <code>nav_item_color.xml</code> ahora usan <code>@color/...</code> en vez de escribir el código del color, así cambiarlo en un solo lugar cambia toda la app. En <code>themes.xml</code>, <code>colorSecondaryContainer</code> pinta el óvalo de la pestaña marcada en la barra de abajo.</p>
 <p class="arch">Archivo <code>app/src/main/res/drawable/bg_foto_vacia.xml</code> <span class="nuevo">ARCHIVO NUEVO</span></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
 &lt;!-- Recuadro punteado para agregar la foto (Crear receta) --&gt;
 &lt;shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"&gt;
     &lt;solid android:color="#FBF6EC" /&gt;
     &lt;stroke
         android:width="1.5dp"
-        android:color="#B9D9D3"
+<span class="nv">        android:color="#B4D2CA"</span>
         android:dashGap="5dp"
         android:dashWidth="6dp" /&gt;
     &lt;corners android:radius="18dp" /&gt;
@@ -4211,8 +5012,8 @@ public class GraficoPastel extends View {
     android:viewportHeight="24"&gt;
     &lt;group android:translateX="0.0" android:translateY="0.0"&gt;
     &lt;group android:scaleX="1.0" android:scaleY="1.0"&gt;
-        &lt;path android:pathData="M2,7 h4 l2,-3 h8 l2,3 h4 v12 h-20 z" android:strokeColor="#FF2A9D8F" android:strokeWidth="1.8" android:strokeLineJoin="round" /&gt;
-        &lt;path android:pathData="M8.0,13.0 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0 Z" android:strokeColor="#FF2A9D8F" android:strokeWidth="1.8" android:strokeLineJoin="round" /&gt;
+<span class="nv">        &lt;path android:pathData="M2,7 h4 l2,-3 h8 l2,3 h4 v12 h-20 z" android:strokeColor="#FF5B9A8B" android:strokeWidth="1.8" android:strokeLineJoin="round" /&gt;</span>
+<span class="nv">        &lt;path android:pathData="M8.0,13.0 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0 Z" android:strokeColor="#FF5B9A8B" android:strokeWidth="1.8" android:strokeLineJoin="round" /&gt;</span>
     &lt;/group&gt;
     &lt;/group&gt;
 &lt;/vector&gt;</code></pre>
@@ -4277,9 +5078,20 @@ public class GraficoPastel extends View {
     &lt;string name="title_favoritos"&gt;Favoritos&lt;/string&gt;
     &lt;string name="hint_favoritos"&gt;Aún no tienes recetas favoritas, toca ♥ en una receta para guardarla aquí&lt;/string&gt;
     &lt;string name="proximamente"&gt;Próximamente...&lt;/string&gt;
+
+<span class="nv">    &lt;!-- Panel Que cocino (Liz) --&gt;</span>
+<span class="nv">    &lt;string name="qc_subtitulo"&gt;Encuentra recetas con lo que tienes en casa&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_marca_ingredientes"&gt;Marca los ingredientes que tienes&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_hint_buscar"&gt;Buscar ingrediente...&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_boton_buscar"&gt;Buscar recetas&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_resultados"&gt;Resultados&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_cantidad"&gt;(%1$d recetas)&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_coincidencia"&gt;✓ %1$d de %2$d ingredientes&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_tiempo_dificultad"&gt;%1$d min · %2$s&lt;/string&gt;</span>
+<span class="nv">    &lt;string name="qc_vacio"&gt;Marca al menos un ingrediente y toca Buscar recetas&lt;/string&gt;</span>
 &lt;/resources&gt;</code></pre>
 
-<h2 id="pr-10">10. Preguntas que te pueden hacer</h2>
+<h2 id="pr-11">11. Preguntas que te pueden hacer</h2>
 
 <p><b>¿Dónde se guarda la foto que toma el usuario?</b><br>En la columna <code>REC_Img</code> (BLOB) de RECETAS, como los bytes de un JPG. La convierte <code>convertirABytes</code> con <code>compress(JPEG, 80)</code>.</p>
 <p><b>¿Y las fotos de las recetas precargadas?</b><br>Dentro de la app en <code>res/drawable-nodpi</code>. La base solo guarda el nombre en <code>REC_ImgRecurso</code>, y el código lo convierte en el id del recurso con <code>getIdentifier</code>.</p>
@@ -4291,6 +5103,10 @@ public class GraficoPastel extends View {
 <p><b>¿Por qué se subió VERSION_BD a 4?</b><br>Porque cambió el script (columna <code>REC_ImgRecurso</code>). Así <code>onUpgrade</code> borra las tablas y <code>onCreate</code> las vuelve a crear con las fotos.</p>
 <p><b>¿Cómo sabe Favoritos cuál fue la última que marqué?</b><br>Al marcarla se guarda la fecha y hora en <code>REC_FechaFavorita</code> y el chip Recientes ordena con <code>ORDER BY REC_FechaFavorita DESC</code>.</p>
 <p><b>¿Por qué <code>RecetaDAO</code> y <code>RecetaCRUD</code> si las dos leen recetas?</b><br>Son de distintos integrantes: <code>RecetaDAO</code> (Liz) devuelve objetos <code>Receta</code> completos para la lista principal; <code>RecetaCRUD</code> (Camilo) devuelve <code>RecetaConPais</code>, una clase plana que antes llenaba Room. Al unir se respetaron los nombres y el código de cada uno, y las dos usan la misma <code>BaseDatos</code>.</p>
+<p><b>¿Cómo sabe ¿Qué cocino? qué recetas puedo hacer?</b><br>Por cada receta cuenta cuántos de sus ingredientes están entre los marcados (<code>SUM(CASE WHEN ... IN (...) THEN 1 ELSE 0 END)</code>) y cuántos lleva en total (<code>COUNT</code>), agrupando con <code>GROUP BY</code>. Muestra solo las que tienen al menos uno (<code>HAVING</code>) y ordena por coincidencias.</p>
+<p><b>¿Por qué no aparecen la sal ni el aceite?</b><br>Porque <code>SIN_BASICOS</code> quita especias, grasas, sal, agua y hielo: se supone que están en toda cocina. Tampoco cuentan en el "de N ingredientes".</p>
+<p><b>¿Por qué los ingredientes marcados se guardan por id y no en el CheckBox?</b><br>Porque el RecyclerView recicla las filas: el mismo CheckBox se usa para otro ingrediente al desplazarse o buscar. Por eso el adapter guarda los ids en un <code>HashSet</code> y en cada <code>onBindViewHolder</code> pone el estado con <code>idsMarcados.contains(id)</code>.</p>
+<p><b>¿Qué es el <code>&lt;include&gt;</code> de activity_main?</b><br>Mete otro layout dentro de este, como si estuviera escrito ahí. Así el panel de Liz vive en su propio archivo (<code>panel_que_cocino.xml</code>) y activity_main no crece tanto.</p>
 <p><b>¿Qué hace <code>setClipToOutline(true)</code>?</b><br>Recorta lo que se dibuja dentro de la vista con la forma de su fondo. Como el fondo tiene esquinas redondas, la foto queda redondeada.</p>
 <p><b>¿Por qué se aplastaba la barra de abajo?</b><br>Tenía alto fijo de 64dp y el BottomNavigationView le sumaba por dentro el espacio de la barra del sistema, así que no entraban el ícono y el texto. Se dejó <code>wrap_content</code> y <code>paddingBottomSystemWindowInsets="false"</code>.</p>
 
@@ -6228,7 +7044,7 @@ layIngredientes.addView(fila);
 </article>
 </main>
 </div>
-<footer>Guías del proyecto Recetario · actualizadas al 03/12/2026</footer>
+<footer>Guías del proyecto Recetario · actualizadas al 05/12/2026</footer>
 <script>
 document.querySelectorAll('table').forEach(t=>{const d=document.createElement('div');d.className='tbl';t.parentNode.insertBefore(d,t);d.appendChild(t)});
 document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='copiar';b.textContent='Copiar';b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/Copiar$/,'').trim());b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1200)};p.appendChild(b)});
