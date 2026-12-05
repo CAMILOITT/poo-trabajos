@@ -21,6 +21,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.recetario.modelo.EquipoPaso;
 import com.example.recetario.modelo.IngredienteReceta;
 import com.example.recetario.modelo.Paso;
 import com.example.recetario.modelo.Receta;
@@ -177,9 +178,27 @@ public class DetalleRecetaActivity extends AppCompatActivity {
             View fila = getLayoutInflater().inflate(R.layout.item_detalle_paso, layPasos, false);
             TextView lblNumeroPaso = fila.findViewById(R.id.lblNumeroPaso);
             TextView lblTextoPaso = fila.findViewById(R.id.lblTextoPaso);
+            TextView lblEquiposPaso = fila.findViewById(R.id.lblEquiposPaso);
 
             lblNumeroPaso.setText(String.valueOf(paso.getNumeroDePaso()));
             lblTextoPaso.setText(paso.getDescripcion());
+
+            // equipos de cocina del paso: "Olla 15 min  ·  Cuchillo 5 min" (los pasos nuevos no tienen)
+            if (!paso.getListaDeEquipos().isEmpty())
+            {
+                String equipos = "";
+                for (int j = 0; j < paso.getListaDeEquipos().size(); j++)
+                {
+                    EquipoPaso equipo = paso.getListaDeEquipos().get(j);
+                    if (j > 0)
+                    {
+                        equipos += "  ·  ";
+                    }
+                    equipos += equipo.getEquipo().getNombre() + " " + equipo.getCantidad() + " " + equipo.getUmTiempo();
+                }
+                lblEquiposPaso.setText(equipos);
+                lblEquiposPaso.setVisibility(View.VISIBLE);
+            }
 
             layPasos.addView(fila);
         }

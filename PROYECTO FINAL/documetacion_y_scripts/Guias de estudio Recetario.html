@@ -75,6 +75,7 @@ footer{text-align:center;color:var(--soft);font-size:13px;padding:0 16px 32px}
 <div class="caja-nuevo"><b>Lo último (05/12): ¿Qué cocino?</b><ul>
 <li>La tercera pestaña ya no dice "Próximamente...": Liz hizo el paquete <code>quecocino</code> y su panel <code>panel_que_cocino.xml</code>. Marcas los ingredientes que tienes y te dice qué recetas puedes cocinar y cuántos de sus ingredientes tienes (sección 9).</li>
 <li>Correcciones: los ingredientes marcados <b>suben al frente</b> de la lista, los resultados muestran también la <b>foto que tomó el usuario</b> y se <b>vuelven a buscar</b> al regresar del detalle o de crear una receta.</li>
+<li><b>Equipos de cocina en el Detalle</b>: debajo de cada paso aparece una etiqueta con lo que usa ("Olla 15 min · Cuchillo 5 min"). Las clases <code>EquipoCocina</code> y <code>EquipoPaso</code> ya se leían de la base pero ninguna pantalla las mostraba (sección 8).</li>
 <li>Liz unificó los colores (<code>verde_principal</code>, <code>verde_claro_liz</code>, <code>gris_texto</code>) y cambió el corazón del encabezado de Favoritos por un libro (<code>ic_libro_favoritos</code>).</li>
 </ul></div>
 <div class="caja-nuevo"><b>Qué cambió desde la guía del 28/11</b><ul>
@@ -3600,7 +3601,8 @@ public class CraerRecetasActivity extends AppCompatActivity {
 <div class="caja-nuevo"><b>Lo nuevo en Detalle receta</b><ul>
 <li>La barra verde se cambió por una <b>foto grande</b> (220dp) arriba, con el botón volver en un círculo blanco encima (como el prototipo). El nombre de la receta pasó debajo de la foto, más grande.</li>
 <li><code>mostrarFoto()</code>: foto del usuario, la precargada o <code>ic_sin_foto</code>.</li>
-<li>"Deshacer cambios" también devuelve la foto, porque <code>recetaAntes</code> guarda la receta con su foto y <code>actualizarReceta</code> la vuelve a escribir.</li></ul></div>
+<li>"Deshacer cambios" también devuelve la foto, porque <code>recetaAntes</code> guarda la receta con su foto y <code>actualizarReceta</code> la vuelve a escribir.</li>
+<li><span class="nuevo">05/12</span> <b>Equipos de cocina en cada paso</b> (ver 8.1).</li></ul></div>
 <p class="arch">Archivo <code>app/src/main/res/layout/activity_detalle_receta.xml</code></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
 &lt;LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -3905,7 +3907,7 @@ public class CraerRecetasActivity extends AppCompatActivity {
 <tr><td><code>lblNombreReceta</code>, <code>lblInfo</code></td><td>TextView</td><td>Nombre (22sp) y "Perú · 2 porciones · Creada dd/MM/yyyy"</td></tr>
 <tr><td><code>btnMeGusta</code>, <code>btnNoMeGusta</code>, <code>btnFavorita</code></td><td>TextView</td><td>Opciones; la elegida se pinta verde con <code>bg_opcion_activa</code></td></tr>
 <tr><td><code>lblKcal</code>, <code>lblProteinas</code>, <code>lblCarbohidratos</code>, <code>lblGrasas</code>, <code>grfMacros</code></td><td>TextView, GraficoPastel</td><td>Calorías y macros por porción</td></tr>
-<tr><td><code>layIngredientes</code>, <code>layPasos</code></td><td>LinearLayout</td><td>Se llenan con <code>item_detalle_ingrediente</code> e <code>item_detalle_paso</code></td></tr>
+<tr><td><code>layIngredientes</code>, <code>layPasos</code></td><td>LinearLayout</td><td>Se llenan con <code>item_detalle_ingrediente</code> e <code>item_detalle_paso</code> (una fila por cada uno, con <code>getLayoutInflater().inflate</code> y <code>addView</code>)</td></tr>
 <tr><td><code>btnEditar</code>, <code>btnDeshacer</code></td><td>Button</td><td>Deshacer empieza <code>gone</code> y solo aparece justo después de guardar una edición</td></tr></table></div>
 <p class="arch">Archivo <code>app/src/main/java/com/example/recetario/detallereceta/DetalleRecetaActivity.java</code></p><pre><code class="language-java">package com.example.recetario.detallereceta;
 
@@ -3930,6 +3932,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+<span class="nv">import com.example.recetario.modelo.EquipoPaso;</span>
 import com.example.recetario.modelo.IngredienteReceta;
 import com.example.recetario.modelo.Paso;
 import com.example.recetario.modelo.Receta;
@@ -4086,9 +4089,27 @@ public class DetalleRecetaActivity extends AppCompatActivity {
             View fila = getLayoutInflater().inflate(R.layout.item_detalle_paso, layPasos, false);
             TextView lblNumeroPaso = fila.findViewById(R.id.lblNumeroPaso);
             TextView lblTextoPaso = fila.findViewById(R.id.lblTextoPaso);
+<span class="nv">            TextView lblEquiposPaso = fila.findViewById(R.id.lblEquiposPaso);</span>
 
             lblNumeroPaso.setText(String.valueOf(paso.getNumeroDePaso()));
             lblTextoPaso.setText(paso.getDescripcion());
+
+<span class="nv">            // equipos de cocina del paso: "Olla 15 min  ·  Cuchillo 5 min" (los pasos nuevos no tienen)</span>
+<span class="nv">            if (!paso.getListaDeEquipos().isEmpty())</span>
+<span class="nv">            {</span>
+<span class="nv">                String equipos = "";</span>
+<span class="nv">                for (int j = 0; j &lt; paso.getListaDeEquipos().size(); j++)</span>
+<span class="nv">                {</span>
+<span class="nv">                    EquipoPaso equipo = paso.getListaDeEquipos().get(j);</span>
+<span class="nv">                    if (j &gt; 0)</span>
+<span class="nv">                    {</span>
+<span class="nv">                        equipos += "  ·  ";</span>
+<span class="nv">                    }</span>
+<span class="nv">                    equipos += equipo.getEquipo().getNombre() + " " + equipo.getCantidad() + " " + equipo.getUmTiempo();</span>
+<span class="nv">                }</span>
+<span class="nv">                lblEquiposPaso.setText(equipos);</span>
+<span class="nv">                lblEquiposPaso.setVisibility(View.VISIBLE);</span>
+<span class="nv">            }</span>
 
             layPasos.addView(fila);
         }
@@ -4202,6 +4223,70 @@ public class DetalleRecetaActivity extends AppCompatActivity {
         }
     }
 }</code></pre>
+<h3>8.1 Equipos de cocina en cada paso <span class="nuevo">NUEVO</span></h3>
+<p>Cada paso de una receta precargada dice qué equipo usa y cuánto tiempo: el script de datos tiene <b>204</b> filas en <code>EQUIPOS_PASOS</code> que unen un paso (<code>INS_Id</code>) con un equipo de <code>EQUIPOS_COCINA</code> (Olla, Sartén, Cuchillo, Licuadora, Horno...), más <code>EOP_Cantidad</code> y <code>EOP_UM_Tiempo</code> (por ejemplo 15 y "min").</p>
+<p><b>De dónde sale el dato</b> (esto ya existía, por eso no cambió el UML):</p>
+<ol><li><code>bd.obtenerReceta(id)</code> → <code>obtenerPasosDeReceta</code> crea cada <code>Paso</code> y por cada uno llama a <code>obtenerEquiposDePaso(conexion, idPaso)</code>.</li>
+<li>Esa consulta hace <code>EQUIPOS_PASOS X INNER JOIN EQUIPOS_COCINA E ON X.IMP_Id = E.IMP_Id WHERE X.INS_Id = ?</code>.</li>
+<li>Con cada fila arma un <code>EquipoCocina</code> (id, nombre, tipo) y lo mete en un <code>EquipoPaso</code> (equipo, cantidad, unidad de tiempo). Todos van en <code>paso.getListaDeEquipos()</code>.</li></ol>
+<p><b>Lo que se agregó</b> (solo la parte visual):</p>
+<ul><li><b><code>item_detalle_paso.xml</code></b>: el texto del paso quedó dentro de un <code>LinearLayout</code> vertical y debajo va <code>lblEquiposPaso</code>: fondo <code>bg_badge</code> (verde clarito con esquinas), letra <code>verde_principal</code> de 12sp y <code>visibility="gone"</code> para que no ocupe espacio si el paso no tiene equipos. <code>tools:visibility="visible"</code> solo hace que se vea en la vista previa de Android Studio.</li>
+<li><b><code>mostrarPasos()</code></b>: si <code>getListaDeEquipos()</code> no está vacía, recorre los <code>EquipoPaso</code> con un <code>for</code> y va pegando <code>getEquipo().getNombre() + " " + getCantidad() + " " + getUmTiempo()</code>; antes de cada uno, menos el primero (<code>if (j &gt; 0)</code>), pone el separador <code>"  ·  "</code>. Luego <code>setText</code> y <code>setVisibility(View.VISIBLE)</code>.</li>
+<li>Las recetas creadas por el usuario no tienen equipos (Crear receta hace <code>new Paso(0, texto, "", numero, new ArrayList&lt;&gt;())</code>), así que en ellas la etiqueta no aparece.</li></ul>
+<p class="arch">Archivo <code>app/src/main/res/layout/item_detalle_paso.xml</code></p><pre><code class="language-xml">&lt;?xml version="1.0" encoding="utf-8"?&gt;
+<span class="nv">&lt;!-- Una fila de paso en el detalle: numero en circulo, texto y equipos de cocina --&gt;</span>
+&lt;LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"&gt;
+
+    &lt;TextView
+        android:id="@+id/lblNumeroPaso"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_numero"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        tools:text="1" /&gt;
+
+<span class="nv">    &lt;LinearLayout</span>
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+<span class="nv">        android:orientation="vertical"&gt;</span>
+
+<span class="nv">        &lt;TextView</span>
+<span class="nv">            android:id="@+id/lblTextoPaso"</span>
+<span class="nv">            android:layout_width="match_parent"</span>
+<span class="nv">            android:layout_height="wrap_content"</span>
+            android:textColor="@color/texto"
+            android:textSize="14sp"
+            tools:text="Lavar y cocinar la quinua 15 min." /&gt;
+
+<span class="nv">        &lt;!-- equipos que usa el paso (se esconde si no tiene) --&gt;</span>
+<span class="nv">        &lt;TextView</span>
+<span class="nv">            android:id="@+id/lblEquiposPaso"</span>
+<span class="nv">            android:layout_width="wrap_content"</span>
+<span class="nv">            android:layout_height="wrap_content"</span>
+<span class="nv">            android:layout_marginTop="4dp"</span>
+<span class="nv">            android:background="@drawable/bg_badge"</span>
+<span class="nv">            android:paddingStart="8dp"</span>
+<span class="nv">            android:paddingTop="2dp"</span>
+<span class="nv">            android:paddingEnd="8dp"</span>
+<span class="nv">            android:paddingBottom="2dp"</span>
+<span class="nv">            android:textColor="@color/verde_principal"</span>
+<span class="nv">            android:textSize="12sp"</span>
+<span class="nv">            android:visibility="gone"</span>
+<span class="nv">            tools:text="Olla 15 min  ·  Cuchillo 5 min"</span>
+<span class="nv">            tools:visibility="visible" /&gt;</span>
+    &lt;/LinearLayout&gt;
+<span class="nv">&lt;/LinearLayout&gt;</span></code></pre>
 <h3>Editar y Deshacer cambios</h3>
 <ol><li><code>editarReceta()</code> guarda la receta actual en <code>recetaAntes</code> y abre Crear receta con <code>startActivityForResult(intent, EDITAR)</code>.</li>
 <li>Crear receta, al guardar bien, hace <code>setResult(RESULT_OK)</code> y <code>finish()</code>.</li>
@@ -5107,6 +5192,7 @@ public class ResultadoAdapter extends RecyclerView.Adapter&lt;ResultadoAdapter.R
 <p><b>¿Por qué no aparecen la sal ni el aceite?</b><br>Porque <code>SIN_BASICOS</code> quita especias, grasas, sal, agua y hielo: se supone que están en toda cocina. Tampoco cuentan en el "de N ingredientes".</p>
 <p><b>¿Por qué los ingredientes marcados se guardan por id y no en el CheckBox?</b><br>Porque el RecyclerView recicla las filas: el mismo CheckBox se usa para otro ingrediente al desplazarse o buscar. Por eso el adapter guarda los ids en un <code>HashSet</code> y en cada <code>onBindViewHolder</code> pone el estado con <code>idsMarcados.contains(id)</code>.</p>
 <p><b>¿Qué es el <code>&lt;include&gt;</code> de activity_main?</b><br>Mete otro layout dentro de este, como si estuviera escrito ahí. Así el panel de Liz vive en su propio archivo (<code>panel_que_cocino.xml</code>) y activity_main no crece tanto.</p>
+<p><b>¿Para qué sirven <code>EquipoCocina</code> y <code>EquipoPaso</code>?</b><br><code>EquipoCocina</code> es un equipo del catálogo (tabla EQUIPOS_COCINA). <code>EquipoPaso</code> es la relación n a m entre un paso y un equipo, con sus datos propios (cantidad y unidad de tiempo), igual que <code>IngredienteReceta</code> lo es entre receta e ingrediente. Se muestran en el Detalle debajo de cada paso.</p>
 <p><b>¿Qué hace <code>setClipToOutline(true)</code>?</b><br>Recorta lo que se dibuja dentro de la vista con la forma de su fondo. Como el fondo tiene esquinas redondas, la foto queda redondeada.</p>
 <p><b>¿Por qué se aplastaba la barra de abajo?</b><br>Tenía alto fijo de 64dp y el BottomNavigationView le sumaba por dentro el espacio de la barra del sistema, así que no entraban el ícono y el texto. Se dejó <code>wrap_content</code> y <code>paddingBottomSystemWindowInsets="false"</code>.</p>
 
