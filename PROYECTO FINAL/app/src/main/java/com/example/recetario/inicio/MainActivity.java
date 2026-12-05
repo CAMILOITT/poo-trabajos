@@ -202,12 +202,6 @@ public class MainActivity extends AppCompatActivity {
         layQueCocino.setVisibility(View.GONE);
     }
 
-    private void verVacio() {
-        layRecetas.setVisibility(View.GONE);
-        layoutFavoritos.setVisibility(View.GONE);
-        tvEmpty.setVisibility(View.VISIBLE);
-    }
-
     private void verQueCocino() {
         layRecetas.setVisibility(View.GONE);
         layoutFavoritos.setVisibility(View.GONE);
@@ -329,6 +323,11 @@ public class MainActivity extends AppCompatActivity {
             filtrarPorTexto(texto);
         }
         cargarRecetasFavoritas();
+
+        //Que cocino: vuelve a buscar con lo que ya estaba marcado
+        if (!adaptadorIngredientes.getIdsMarcados().isEmpty()) {
+            buscarRecetasQc();
+        }
     }
 
     // buscador y orden de Favoritos (igual que en la pantalla de Liz)

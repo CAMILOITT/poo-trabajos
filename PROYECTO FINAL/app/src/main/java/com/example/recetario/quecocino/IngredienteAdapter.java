@@ -18,8 +18,13 @@ public class IngredienteAdapter extends RecyclerView.Adapter<IngredienteAdapter.
 
     private HashSet<Integer> idsMarcados = new HashSet<>();
 
+    //los marcados (en el orden que se marcaron) y lo ultimo que se busco
+    private ArrayList<OpcionIngrediente> marcados = new ArrayList<>();
+    private ArrayList<OpcionIngrediente> buscados;
+
     public IngredienteAdapter(ArrayList<OpcionIngrediente> ingredientes) {
         this.ingredientes = ingredientes;
+        this.buscados = ingredientes;
 
     }
 
@@ -44,9 +49,17 @@ public class IngredienteAdapter extends RecyclerView.Adapter<IngredienteAdapter.
         holder.chkIngrediente.setOnCheckedChangeListener((boton, marcado) -> {
             if (marcado) {
                 idsMarcados.add(idIngrediente);
+                marcados.add(ingrediente);
             } else {
                 idsMarcados.remove(idIngrediente);
+                for (int i = 0; i < marcados.size(); i++) {
+                    if (marcados.get(i).getIdIngrediente() == idIngrediente) {
+                        marcados.remove(i);
+                        break;
+                    }
+                }
             }
+            ordenarMarcadosPrimero();
         });
     }
 
@@ -56,7 +69,18 @@ public class IngredienteAdapter extends RecyclerView.Adapter<IngredienteAdapter.
     }
 
     public void actualizarIngredientes(ArrayList<OpcionIngrediente> nuevosIngredientes) {
-        ingredientes = nuevosIngredientes;
+        buscados = nuevosIngredientes;
+        ordenarMarcadosPrimero();
+    }
+
+    //los marcados van al frente para verlos y poder desmarcarlos facil
+    private void ordenarMarcadosPrimero() {
+        ingredientes = new ArrayList<>(marcados);
+        for (OpcionIngrediente ingrediente : buscados) {
+            if (!idsMarcados.contains(ingrediente.getIdIngrediente())) {
+                ingredientes.add(ingrediente);
+            }
+        }
         notifyDataSetChanged();
     }
 

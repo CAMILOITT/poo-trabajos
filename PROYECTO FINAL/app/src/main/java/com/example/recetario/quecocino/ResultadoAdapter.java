@@ -41,7 +41,9 @@ public class ResultadoAdapter extends RecyclerView.Adapter<ResultadoAdapter.Resu
         holder.lblTiempoDificultad.setText(pantalla.getString(R.string.qc_tiempo_dificultad,
                 receta.getTiempoEstimado(), receta.getDificultad()));
 
-        if(receta.getImgRecurso() !=null) {
+        if(receta.getImagen() != null) {
+            holder.imgReceta.setImageBitmap(receta.getImagen());
+        } else if(receta.getImgRecurso() !=null) {
             int idImagen = pantalla.getResources().getIdentifier(
                     receta.getImgRecurso(), "drawable", pantalla.getPackageName());
             holder.imgReceta.setImageResource(idImagen);
