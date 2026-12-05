@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Papa, ajo y queso del encabezado de Que cocino (Liz) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="64dp"
+    android:viewportWidth="120"
+    android:viewportHeight="70">
+
+    <!-- sombra -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M14,64 a46,5 0 1,0 92,0 a46,5 0 1,0 -92,0 Z" />
+
+    <!-- papa -->
+    <path
+        android:fillColor="#FFC8955A"
+        android:strokeColor="#FF8A5A2B"
+        android:strokeWidth="1.5"
+        android:pathData="M8,46 a24,15 0 1,0 48,0 a24,15 0 1,0 -48,0 Z" />
+    <path
+        android:fillColor="#FF8A5A2B"
+        android:pathData="M22.4,42 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M34.4,50 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M18.4,51 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0 Z" />
+
+    <!-- ajo -->
+    <path
+        android:fillColor="#FFF3E3C3"
+        android:strokeColor="#FFB89A6A"
+        android:strokeWidth="1.5"
+        android:pathData="M60,10 C58,18 46,27 46,43 C46,56 52,63 60,63 C68,63 74,56 74,43 C74,27 62,18 60,10 Z" />
+    <path
+        android:strokeColor="#FFC9AE80"
+        android:strokeWidth="1.2"
+        android:pathData="M60,16 C55,29 54,46 57,62 M60,16 C65,29 66,46 63,62" />
+    <path
+        android:strokeColor="#FF6E9B5A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M60,10 L60,3" />
+
+    <!-- queso -->
+    <path
+        android:fillColor="#FFFBE38A"
+        android:pathData="M80,30 L112,24 L116,34 L84,40 Z" />
+    <path
+        android:fillColor="#FFF2C94C"
+        android:pathData="M84,40 L116,34 L116,58 L84,64 Z" />
+    <path
+        android:fillColor="#FFE0B23A"
+        android:pathData="M80,30 L84,40 L84,64 L80,56 Z" />
+    <path
+        android:fillColor="#FFE0B23A"
+        android:pathData="M89,48 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z M101.5,44 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 Z M98,55 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 Z" />
+</vector>

@@ -13,6 +13,7 @@ import android.text.TextWatcher;
 import android.view.View;
 import android.widget.EditText;
 import android.widget.TextView;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -21,6 +22,7 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+import androidx.recyclerview.widget.GridLayoutManager;
 
 import com.example.recetario.favoritos.RecetaCRUD;
 import com.example.recetario.favoritos.RecetaConPais;
@@ -28,6 +30,10 @@ import com.example.recetario.modelo.Receta;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.chip.ChipGroup;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
+import com.example.recetario.quecocino.IngredienteAdapter;
+import com.example.recetario.quecocino.QueCocinoDAO;
+import com.example.recetario.quecocino.RecetaCoincidencia;
+import com.example.recetario.quecocino.ResultadoAdapter;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -51,6 +57,11 @@ public class MainActivity extends AppCompatActivity {
     private View layoutFavoritos;
     private EditText etBuscarFavoritos;
     private ChipGroup cgOrdenFavoritos;
+    private QueCocinoDAO queCocinoDAO;
+    private View layQueCocino;
+    private IngredienteAdapter adaptadorIngredientes;
+    private ResultadoAdapter adaptadorResultados;
+    private TextView lblCantidadResultados, lblSinResultadosQc;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -68,6 +79,7 @@ public class MainActivity extends AppCompatActivity {
         configurarBuscador();
         configurarFiltros();
         configurarBuscadorFavoritos();
+        configurarQueCocino();
         configurarNavegacion();
 
         // el boton + solo llama al metodo
@@ -87,6 +99,7 @@ public class MainActivity extends AppCompatActivity {
         baseDatos.getReadableDatabase();
         recetaDAO = new RecetaDAO(baseDatos);
         recetaCRUD = new RecetaCRUD(baseDatos);
+        queCocinoDAO = new QueCocinoDAO(baseDatos);
     }
 
     // ===== pantalla Recetas (logica de Liz) =====
@@ -178,6 +191,7 @@ public class MainActivity extends AppCompatActivity {
         layRecetas.setVisibility(View.VISIBLE);
         layoutFavoritos.setVisibility(View.GONE);
         tvEmpty.setVisibility(View.GONE);
+        layQueCocino.setVisibility(View.GONE);
     }
 
     private void verFavoritos() {
@@ -185,6 +199,7 @@ public class MainActivity extends AppCompatActivity {
         layoutFavoritos.setVisibility(View.VISIBLE);
         tvEmpty.setVisibility(View.GONE);
         cargarRecetasFavoritas();
+        layQueCocino.setVisibility(View.GONE);
     }
 
     private void verVacio() {
@@ -192,6 +207,73 @@ public class MainActivity extends AppCompatActivity {
         layoutFavoritos.setVisibility(View.GONE);
         tvEmpty.setVisibility(View.VISIBLE);
     }
+
+    private void verQueCocino() {
+        layRecetas.setVisibility(View.GONE);
+        layoutFavoritos.setVisibility(View.GONE);
+        tvEmpty.setVisibility(View.GONE);
+        layQueCocino.setVisibility(View.VISIBLE);
+    }
+
+    private void configurarQueCocino() {
+        layQueCocino = findViewById(R.id.layQueCocino);
+        lblCantidadResultados = findViewById(R.id.lblCantidadResultados);
+        lblSinResultadosQc = findViewById(R.id.lblSinResultadosQc);
+
+        //ingredientes en dos columnas
+        RecyclerView rvIngredientes = findViewById(R.id.rvIngredientes);
+        rvIngredientes.setLayoutManager(new GridLayoutManager(this, 2));
+        adaptadorIngredientes = new IngredienteAdapter(queCocinoDAO.buscarIngredientes(""));
+        rvIngredientes.setAdapter(adaptadorIngredientes);
+
+        //resultados uno debajo del otro
+        RecyclerView rvResultados = findViewById(R.id.rvResultados);
+        rvResultados.setLayoutManager(new LinearLayoutManager(this));
+        adaptadorResultados = new ResultadoAdapter(new ArrayList<>(), this);
+        rvResultados.setAdapter(adaptadorResultados);
+
+        //al escribir se buscan otros ingredientes, lo marcado se conserva
+        EditText txtBuscarIngrediente = findViewById(R.id.txtBuscarIngrediente);
+        txtBuscarIngrediente.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                adaptadorIngredientes.actualizarIngredientes(
+                        queCocinoDAO.buscarIngredientes(s.toString()));
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+            }
+        });
+
+        Button btnBuscarRecetas = findViewById(R.id.btnBuscarRecetas);
+        btnBuscarRecetas.setOnClickListener(v -> buscarRecetasQc());
+    }
+
+    private void buscarRecetasQc() {
+        ArrayList<RecetaCoincidencia> resultados =
+                queCocinoDAO.buscarRecetas(adaptadorIngredientes.getIdsMarcados());
+        adaptadorResultados.actualizarRecetas(resultados);
+        lblCantidadResultados.setText(getString(R.string.qc_cantidad, resultados.size()));
+
+        if (resultados.isEmpty()) {
+            lblSinResultadosQc.setVisibility(View.VISIBLE);
+        } else {
+            lblSinResultadosQc.setVisibility(View.GONE);
+        }
+    }
+    public void cambiarFavoritaQc(RecetaCoincidencia receta) {
+        receta.cambiarFavorita();
+        recetaDAO.cambiarFavorita(receta.getIdReceta(), receta.getEsFavorita());
+        adaptadorResultados.notifyDataSetChanged();
+        actualizarListas();
+    }
+
+
 
     private void cargarRecetasFavoritas() {
         List<RecetaConPais> favoritas;
@@ -222,7 +304,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    // corazon de la lista de Recetas (marca o desmarca)
+    //corazon de la lista de Recetas (marca o desmarca)
     public void cambiarFavorita(Receta receta) {
         receta.cambiarFavorita();
         recetaDAO.cambiarFavorita(receta.getId(), receta.getEsFavorita());
@@ -271,8 +353,6 @@ public class MainActivity extends AppCompatActivity {
         cgOrdenFavoritos.setOnCheckedStateChangeListener((grupo, idsMarcados) -> cargarRecetasFavoritas());
     }
 
-    // ===== barra de abajo (como en el proyecto de Favoritos + pestaña Recetas) =====
-
     private void configurarNavegacion() {
         layRecetas = findViewById(R.id.layRecetas);
         layoutFavoritos = findViewById(R.id.layoutFavoritos);
@@ -290,7 +370,7 @@ public class MainActivity extends AppCompatActivity {
             } else if (itemId == R.id.nav_favoritos) {
                 verFavoritos();
             } else {
-                verVacio();
+                verQueCocino();
             }
             return true;
         });

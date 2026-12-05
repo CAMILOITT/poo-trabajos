@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo de cada ingrediente: cambia solo cuando se marca (Que cocino) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- marcado: verde clarito con borde verde -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/verde_claro_liz" />
+            <stroke android:width="1.5dp" android:color="@color/verde_principal" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+
+    <!-- sin marcar: blanco con borde gris -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <stroke android:width="1dp" android:color="@color/borde" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</selector>

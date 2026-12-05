@@ -56,4 +56,15 @@
     <string name="title_favoritos">Favoritos</string>
     <string name="hint_favoritos">Aún no tienes recetas favoritas, toca ♥ en una receta para guardarla aquí</string>
     <string name="proximamente">Próximamente...</string>
+
+    <!-- Panel Que cocino (Liz) -->
+    <string name="qc_subtitulo">Encuentra recetas con lo que tienes en casa</string>
+    <string name="qc_marca_ingredientes">Marca los ingredientes que tienes</string>
+    <string name="qc_hint_buscar">Buscar ingrediente...</string>
+    <string name="qc_boton_buscar">Buscar recetas</string>
+    <string name="qc_resultados">Resultados</string>
+    <string name="qc_cantidad">(%1$d recetas)</string>
+    <string name="qc_coincidencia">✓ %1$d de %2$d ingredientes</string>
+    <string name="qc_tiempo_dificultad">%1$d min · %2$s</string>
+    <string name="qc_vacio">Marca al menos un ingrediente y toca Buscar recetas</string>
 </resources>
